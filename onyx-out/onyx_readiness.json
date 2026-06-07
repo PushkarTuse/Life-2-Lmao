@@ -1,0 +1,12 @@
+{
+  "status": "blocked",
+  "reason": "docker_missing",
+  "docker_available": false,
+  "docker_compose_available": false,
+  "deployment_started": false,
+  "expected_first_artifact": "onyx_data/",
+  "notes": [
+    "Onyx official local quickstart is Docker-based.",
+    "No local Onyx deployment files were generated in this session."
+  ]
+}

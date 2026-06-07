@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+graphify-out/
+data/
+logs/
+accidental_scan_report.txt
+accidental_dat_spect_cleanup_report.md
+accidental_dat_spect_backup/
+ca_job_discovery_tool.egg-info/
+AGENTS.md
+.cursor/
+.codex/
+.obsidian/
+obsidian/

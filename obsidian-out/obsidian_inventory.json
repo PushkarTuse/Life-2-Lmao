@@ -1,0 +1,16 @@
+{
+  "status": "configured_not_gui_verified",
+  "vault_root": "C:\\Users\\Pushakar\\Desktop\\LifeLmao",
+  "plugin_id": "agent-client",
+  "plugin_version": "0.10.2",
+  "default_agent_id": "codex-acp",
+  "node_path": "C:\\Program Files\\nodejs\\node.exe",
+  "codex_acp_command": "C:\\Users\\Pushakar\\AppData\\Roaming\\npm\\codex-acp.cmd",
+  "files": [
+    ".obsidian/community-plugins.json",
+    ".obsidian/plugins/agent-client/manifest.json",
+    ".obsidian/plugins/agent-client/main.js",
+    ".obsidian/plugins/agent-client/styles.css",
+    ".obsidian/plugins/agent-client/data.json"
+  ]
+}

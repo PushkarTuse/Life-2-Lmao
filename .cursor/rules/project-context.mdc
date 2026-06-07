@@ -1,0 +1,14 @@
+---
+description: Always-on project context for Cursor
+alwaysApply: true
+---
+
+# Project context
+
+- Read `PROJECT_CONTEXT.md`, `docs/ROADMAP.md`, and `docs/CODEBASE_SUMMARY.md` before large changes.
+- If `graphify-out/GRAPH_REPORT.md` exists, read it before broad file search.
+- This repo is a LinkedIn-first MVP for CA and finance job discovery.
+- Respect the 24-hour hard filter and 2-hour priority window.
+- Prefer manual-triggered, local-first architecture.
+- Do not add cron, queues, Postgres, or multi-source scraping unless explicitly requested.
+- Update living docs when architecture or code-file responsibilities change.

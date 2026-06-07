@@ -1,0 +1,40 @@
+{
+  "defaultAgentId": "codex-acp",
+  "nodePath": "C:\\Program Files\\nodejs\\node.exe",
+  "claude": {
+    "id": "claude-code-acp",
+    "displayName": "Claude Code",
+    "apiKey": "",
+    "command": "claude-agent-acp",
+    "args": [],
+    "env": []
+  },
+  "codex": {
+    "id": "codex-acp",
+    "displayName": "Codex",
+    "apiKey": "",
+    "command": "C:\\Users\\Pushakar\\AppData\\Roaming\\npm\\codex-acp.cmd",
+    "args": [],
+    "env": []
+  },
+  "gemini": {
+    "id": "gemini-cli",
+    "displayName": "Gemini CLI",
+    "apiKey": "",
+    "command": "gemini",
+    "args": [
+      "--experimental-acp"
+    ],
+    "env": []
+  },
+  "customAgents": [],
+  "autoAllowPermissions": false,
+  "autoMentionActiveNote": true,
+  "enableSystemNotifications": true,
+  "debugMode": false,
+  "windowsWslMode": false,
+  "chatViewLocation": "right-tab",
+  "enableFloatingChat": false,
+  "lastUsedModels": {},
+  "lastUsedModes": {}
+}

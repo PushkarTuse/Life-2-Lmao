@@ -1,0 +1,127 @@
+# Prestigious / reputed companies for CA and finance roles in India.
+# One company name per line. Matching is case-insensitive substring.
+# Tier 1 — Big 4 and global elite
+Deloitte
+PwC
+PricewaterhouseCoopers
+EY
+Ernst & Young
+KPMG
+McKinsey
+BCG
+Boston Consulting
+Bain
+Goldman Sachs
+JP Morgan
+JPMorgan
+Morgan Stanley
+Citibank
+Citi
+HSBC
+Deutsche Bank
+Barclays
+UBS
+Credit Suisse
+BNP Paribas
+Standard Chartered
+# Tier 1 — Indian conglomerates
+Tata
+Reliance
+Mahindra
+Aditya Birla
+Adani
+Godrej
+Bajaj
+Wipro
+Infosys
+TCS
+HCL
+L&T
+Larsen & Toubro
+ITC
+HDFC
+ICICI
+Kotak
+Axis Bank
+SBI
+State Bank
+Yes Bank
+IndusInd
+Vedanta
+JSW
+Hindustan Unilever
+HUL
+Nestle
+Procter & Gamble
+P&G
+Unilever
+# Tier 2 — Large Indian companies
+Amazon
+Google
+Microsoft
+Apple
+Meta
+Flipkart
+Swiggy
+Zomato
+Paytm
+PhonePe
+Razorpay
+CRED
+Zerodha
+Groww
+Nykaa
+PolicyBazaar
+MakeMyTrip
+Ola
+Uber
+Samsung
+LG
+Sony
+Volvo
+Bosch
+Siemens
+ABB
+Honeywell
+GE
+General Electric
+3M
+Accenture
+Capgemini
+Cognizant
+Tech Mahindra
+Mphasis
+Genpact
+WNS
+EXL
+# Tier 2 — Accounting and advisory firms
+BDO
+Grant Thornton
+RSM
+Mazars
+Baker Tilly
+Crowe
+PKF
+Moore
+Nexdigm
+S.R. Batliboi
+Walker Chandiok
+# Tier 2 — Financial services
+Blackrock
+Vanguard
+Fidelity
+Franklin Templeton
+Avendus
+Edelweiss
+Motilal Oswal
+Angel One
+IIFL
+Sharekhan
+Nippon
+SBI Mutual Fund
+UTI
+LIC
+Max Life
+HDFC Life
+ICICI Prudential
+Birla Sun Life

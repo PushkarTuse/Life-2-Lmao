@@ -1,0 +1,3 @@
+# Email recipients for job discovery run notifications.
+# One email address per line. Lines starting with # are ignored.
+raxalino@gmail.com

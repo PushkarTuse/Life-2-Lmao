@@ -1,0 +1,314 @@
+domain,input_role,expanded_query,category,priority,tags
+Finance,Articleship,articleship,ENTRY_LEVEL,1,articleship|ca|entry-level
+Finance,Articleship,article assistant,ENTRY_LEVEL,1,articleship|audit|entry-level
+Finance,Articleship,ca articleship,ENTRY_LEVEL,2,articleship|ca|entry-level
+Finance,Articleship,industrial trainee,ENTRY_LEVEL,2,articleship|ca|training
+Finance,Chartered Accountant,chartered accountant,ENTRY_LEVEL,1,ca|qualified|finance
+Finance,Chartered Accountant,qualified ca,ENTRY_LEVEL,2,ca|qualified|finance
+Finance,Chartered Accountant,newly qualified ca,ENTRY_LEVEL,2,ca|qualified|finance
+Finance,CA Fresher,ca fresher,ENTRY_LEVEL,1,ca|fresher|entry-level
+Finance,CA Fresher,chartered accountant fresher,ENTRY_LEVEL,1,ca|fresher|entry-level
+Finance,CA Fresher,fresher chartered accountant,ENTRY_LEVEL,1,ca|fresher|entry-level
+Finance,CA Fresher,ca inter,ENTRY_LEVEL,2,ca-inter|entry-level|finance
+Finance,CA Fresher,semi qualified ca,ENTRY_LEVEL,2,semi-qualified|ca|finance
+Finance,CA Fresher,graduate accountant,ENTRY_LEVEL,2,graduate|accountant|fresher
+Finance,CA Fresher,entry level finance,ENTRY_LEVEL,2,entry-level|finance|fresher
+Finance,CA Fresher,audit associate,AUDIT_AND_ASSURANCE,2,audit|assurance|ca
+Finance,CA Fresher,audit associate fresher,AUDIT_AND_ASSURANCE,2,audit|associate|fresher
+Finance,CA Fresher,statutory audit associate,AUDIT_AND_ASSURANCE,2,audit|statutory-audit|assurance
+Finance,CA Fresher,assurance associate,AUDIT_AND_ASSURANCE,2,assurance|audit|ca
+Finance,CA Fresher,audit trainee,AUDIT_AND_ASSURANCE,2,audit|trainee|fresher
+Finance,CA Fresher,tax analyst,TAXATION,3,tax|analyst|ca
+Finance,CA Fresher,tax analyst fresher,TAXATION,2,tax|analyst|fresher
+Finance,CA Fresher,direct tax analyst,TAXATION,3,direct-tax|tax|analyst
+Finance,CA Fresher,gst analyst,TAXATION,3,gst|tax|analyst
+Finance,CA Fresher,taxation trainee,TAXATION,3,taxation|trainee|fresher
+Finance,CA Fresher,finance analyst,CORPORATE_FINANCE_AND_FPNA,3,finance|analyst|fp&a
+Finance,CA Fresher,finance analyst fresher,CORPORATE_FINANCE_AND_FPNA,2,finance|analyst|fresher
+Finance,CA Fresher,analyst finance,CORPORATE_FINANCE_AND_FPNA,3,finance|analyst|fresher
+Finance,CA Fresher,associate finance,CORPORATE_FINANCE_AND_FPNA,3,finance|associate|fresher
+Finance,CA Fresher,financial analyst,CORPORATE_FINANCE_AND_FPNA,3,finance|analyst|financial-analysis
+Finance,CA Fresher,junior accountant,FINANCIAL_REPORTING_AND_ACCOUNTING,3,accountant|junior|reporting
+Finance,CA Fresher,accounts trainee,FINANCIAL_REPORTING_AND_ACCOUNTING,3,accounts|trainee|reporting
+Finance,CA Fresher,accounting analyst,FINANCIAL_REPORTING_AND_ACCOUNTING,3,accounting|analyst|reporting
+Finance,CA Fresher,financial reporting analyst,FINANCIAL_REPORTING_AND_ACCOUNTING,3,financial-reporting|analyst|accounting
+Finance,Direct Tax,direct tax,TAXATION,1,tax|direct-tax|ca
+Finance,Direct Tax,direct tax executive,TAXATION,1,tax|direct-tax|executive
+Finance,Direct Tax,direct tax analyst,TAXATION,1,direct-tax|tax|analyst
+Finance,Direct Tax,corporate tax,TAXATION,1,corporate-tax|tax|finance
+Finance,Direct Tax,corporate tax analyst,TAXATION,2,corporate-tax|tax|analyst
+Finance,Direct Tax,income tax,TAXATION,2,income-tax|tax|finance
+Finance,Direct Tax,income tax executive,TAXATION,2,income-tax|tax|executive
+Finance,Direct Tax,tax consultant,TAXATION,2,tax|consulting|finance
+Finance,Direct Tax,tax analyst fresher,TAXATION,2,tax|analyst|fresher
+Finance,Direct Tax,taxation trainee,TAXATION,2,taxation|trainee|fresher
+Finance,Direct Tax,tax analyst,TAXATION,3,tax|analyst|finance
+Finance,Direct Tax,taxation analyst,TAXATION,3,taxation|analyst|finance
+Finance,CA Finance All,audit associate,AUDIT_AND_ASSURANCE,1,audit|assurance|ca
+Finance,CA Finance All,audit associate fresher,AUDIT_AND_ASSURANCE,1,audit|associate|fresher
+Finance,CA Finance All,audit trainee,AUDIT_AND_ASSURANCE,2,audit|trainee|fresher
+Finance,CA Finance All,direct tax analyst,TAXATION,1,direct-tax|tax|analyst
+Finance,CA Finance All,tax analyst fresher,TAXATION,2,tax|analyst|fresher
+Finance,CA Finance All,finance analyst,CORPORATE_FINANCE_AND_FPNA,1,finance|analyst|fp&a
+Finance,CA Finance All,finance analyst fresher,CORPORATE_FINANCE_AND_FPNA,1,finance|analyst|fresher
+Finance,CA Finance All,entry level finance,CORPORATE_FINANCE_AND_FPNA,1,entry-level|finance|fresher
+Finance,CA Finance All,associate finance,CORPORATE_FINANCE_AND_FPNA,2,finance|associate|fresher
+Finance,CA Finance All,analyst finance,CORPORATE_FINANCE_AND_FPNA,2,finance|analyst|fresher
+Finance,CA Finance All,fp&a analyst,CORPORATE_FINANCE_AND_FPNA,1,fp&a|analyst|corporate-finance
+Finance,CA Finance All,graduate accountant,FINANCIAL_REPORTING_AND_ACCOUNTING,2,graduate|accountant|fresher
+Finance,CA Finance All,junior accountant,FINANCIAL_REPORTING_AND_ACCOUNTING,2,accountant|junior|reporting
+Finance,CA Finance All,accounts trainee,FINANCIAL_REPORTING_AND_ACCOUNTING,2,accounts|trainee|reporting
+Finance,CA Finance All,financial reporting analyst,FINANCIAL_REPORTING_AND_ACCOUNTING,1,financial-reporting|analyst|accounting
+Finance,CA Finance All,risk advisory analyst,COMPLIANCE_AND_RISK,1,risk|advisory|controls
+Finance,CA Finance All,transaction advisory,ADVISORY_AND_CONSULTING,1,transaction-advisory|deals|valuation
+Finance,CA Finance All,deloitte chartered accountant,BIG4_AND_REPUTED_FIRM_QUERIES,1,big4|deloitte|ca
+Finance,Audit Associate,audit associate,AUDIT_AND_ASSURANCE,1,audit|assurance|associate
+Finance,Audit Associate,audit associate fresher,AUDIT_AND_ASSURANCE,1,audit|associate|fresher
+Finance,Audit Associate,statutory audit associate,AUDIT_AND_ASSURANCE,1,statutory-audit|audit|assurance
+Finance,Audit Associate,assurance associate,AUDIT_AND_ASSURANCE,1,assurance|audit|associate
+Finance,Audit Associate,audit trainee,AUDIT_AND_ASSURANCE,2,audit|trainee|fresher
+Finance,Audit Associate,external audit associate,AUDIT_AND_ASSURANCE,2,external-audit|audit|assurance
+Finance,Audit Associate,audit analyst,AUDIT_AND_ASSURANCE,2,audit|analyst|assurance
+Finance,Audit Associate,internal audit analyst,AUDIT_AND_ASSURANCE,2,internal-audit|audit|controls
+Finance,Audit Associate,big 4 audit,BIG4_AND_REPUTED_FIRM_QUERIES,3,big4|audit|prestige
+Finance,Audit Associate,deloitte audit,BIG4_AND_REPUTED_FIRM_QUERIES,3,deloitte|audit|prestige
+Finance,Audit Associate,ey audit,BIG4_AND_REPUTED_FIRM_QUERIES,3,ey|audit|prestige
+Finance,Audit Associate,kpmg audit,BIG4_AND_REPUTED_FIRM_QUERIES,3,kpmg|audit|prestige
+Finance,Audit Associate,pwc audit,BIG4_AND_REPUTED_FIRM_QUERIES,3,pwc|audit|prestige
+Finance,Finance Analyst,finance analyst,CORPORATE_FINANCE_AND_FPNA,1,finance|analyst|fp&a
+Finance,Finance Analyst,finance analyst fresher,CORPORATE_FINANCE_AND_FPNA,1,finance|analyst|fresher
+Finance,Finance Analyst,financial analyst,CORPORATE_FINANCE_AND_FPNA,1,finance|analyst|financial-analysis
+Finance,Finance Analyst,entry level finance,CORPORATE_FINANCE_AND_FPNA,1,entry-level|finance|fresher
+Finance,Finance Analyst,analyst finance,CORPORATE_FINANCE_AND_FPNA,1,finance|analyst|fresher
+Finance,Finance Analyst,associate finance,CORPORATE_FINANCE_AND_FPNA,1,finance|associate|fresher
+Finance,Finance Analyst,fp&a analyst,CORPORATE_FINANCE_AND_FPNA,1,fp&a|analyst|planning
+Finance,Finance Analyst,financial planning analyst,CORPORATE_FINANCE_AND_FPNA,2,financial-planning|analyst|fp&a
+Finance,Finance Analyst,corporate finance analyst,CORPORATE_FINANCE_AND_FPNA,2,corporate-finance|analyst|finance
+Finance,Finance Analyst,business finance analyst,CORPORATE_FINANCE_AND_FPNA,2,business-finance|analyst|finance
+Finance,Risk Advisory,risk advisory analyst,COMPLIANCE_AND_RISK,1,risk|advisory|controls
+Finance,Risk Advisory,risk advisory,COMPLIANCE_AND_RISK,1,risk|advisory|controls
+Finance,Risk Advisory,internal controls,COMPLIANCE_AND_RISK,2,internal-controls|controls|risk
+Finance,Risk Advisory,sox compliance,COMPLIANCE_AND_RISK,2,sox|compliance|controls
+Finance,Risk Advisory,enterprise risk,COMPLIANCE_AND_RISK,2,enterprise-risk|risk|governance
+Finance,Risk Advisory,financial risk analyst,COMPLIANCE_AND_RISK,2,financial-risk|risk|analyst
+Finance,Transaction Advisory,transaction advisory,ADVISORY_AND_CONSULTING,1,transaction-advisory|deals|valuation
+Finance,Transaction Advisory,deal advisory,ADVISORY_AND_CONSULTING,1,deal-advisory|deals|valuation
+Finance,Transaction Advisory,due diligence analyst,ADVISORY_AND_CONSULTING,2,due-diligence|deals|analyst
+Finance,Transaction Advisory,valuation analyst,ADVISORY_AND_CONSULTING,2,valuation|analyst|deals
+Finance,Transaction Advisory,business valuation analyst,ADVISORY_AND_CONSULTING,2,business-valuation|valuation|analyst
+Finance,Transaction Advisory,m&a advisory,ADVISORY_AND_CONSULTING,2,m&a|advisory|deals
+Software Engineering,Software Engineering All,associate software engineer,GENERAL_SOFTWARE_ENTRY,1,software|engineering|entry-level
+Software Engineering,Software Engineering All,software engineer fresher,GENERAL_SOFTWARE_ENTRY,1,software|engineering|fresher
+Software Engineering,Software Engineering All,fresher software engineer,GENERAL_SOFTWARE_ENTRY,1,software|engineering|fresher
+Software Engineering,Software Engineering All,graduate software engineer,GENERAL_SOFTWARE_ENTRY,1,software|engineering|graduate
+Software Engineering,Software Engineering All,sde 1,GENERAL_SOFTWARE_ENTRY,1,sde-1|software|entry-level
+Software Engineering,Software Engineering All,sde i,GENERAL_SOFTWARE_ENTRY,1,sde-i|software|entry-level
+Software Engineering,Software Engineering All,junior software developer,GENERAL_SOFTWARE_ENTRY,2,software|developer|junior
+Software Engineering,Software Engineering All,backend engineer java,BACKEND_ENGINEERING,2,backend|java|spring
+Software Engineering,Software Engineering All,backend developer fresher,BACKEND_ENGINEERING,2,backend|developer|fresher
+Software Engineering,Software Engineering All,frontend developer react,FRONTEND_ENGINEERING,2,frontend|react|javascript
+Software Engineering,Software Engineering All,frontend developer fresher,FRONTEND_ENGINEERING,2,frontend|developer|fresher
+Software Engineering,Software Engineering All,full stack developer fresher,FULL_STACK_ENGINEERING,2,full-stack|react|node
+Software Engineering,Software Engineering All,junior data engineer,DATA_ENGINEERING,3,data|engineering|sql
+Software Engineering,Backend Engineer,backend engineer java,BACKEND_ENGINEERING,1,backend|java|spring
+Software Engineering,Backend Engineer,java spring boot developer,BACKEND_ENGINEERING,1,java|spring-boot|backend
+Software Engineering,Backend Engineer,associate backend engineer,BACKEND_ENGINEERING,1,backend|associate|engineering
+Software Engineering,Backend Engineer,junior backend developer,BACKEND_ENGINEERING,1,backend|developer|junior
+Software Engineering,Backend Engineer,spring boot microservices,BACKEND_ENGINEERING,2,spring-boot|microservices|backend
+Software Engineering,Backend Engineer,rest api developer java,BACKEND_ENGINEERING,2,rest-api|java|backend
+Software Engineering,Backend Engineer,java developer fresher,BACKEND_ENGINEERING,2,java|developer|fresher
+Software Engineering,Backend Engineer,backend developer fresher,BACKEND_ENGINEERING,2,backend|developer|fresher
+Software Engineering,Backend Engineer,backend developer python,BACKEND_ENGINEERING,2,backend|python|developer
+Software Engineering,Backend Engineer,node.js backend developer,BACKEND_ENGINEERING,2,backend|node.js|developer
+Software Engineering,Frontend Engineer,frontend developer react,FRONTEND_ENGINEERING,1,frontend|react|javascript
+Software Engineering,Frontend Engineer,react developer fresher,FRONTEND_ENGINEERING,1,react|frontend|fresher
+Software Engineering,Frontend Engineer,associate frontend developer,FRONTEND_ENGINEERING,1,frontend|associate|developer
+Software Engineering,Frontend Engineer,junior frontend engineer,FRONTEND_ENGINEERING,1,frontend|junior|engineering
+Software Engineering,Frontend Engineer,frontend developer fresher,FRONTEND_ENGINEERING,1,frontend|developer|fresher
+Software Engineering,Frontend Engineer,angular developer fresher,FRONTEND_ENGINEERING,2,angular|frontend|fresher
+Software Engineering,Frontend Engineer,vue developer junior,FRONTEND_ENGINEERING,2,vue|frontend|junior
+Software Engineering,Frontend Engineer,next.js developer,FRONTEND_ENGINEERING,2,next.js|frontend|react
+Software Engineering,Frontend Engineer,javascript developer fresher,FRONTEND_ENGINEERING,2,javascript|frontend|fresher
+Software Engineering,Frontend Engineer,typescript frontend developer,FRONTEND_ENGINEERING,2,typescript|frontend|developer
+Software Engineering,Full Stack Developer,full stack developer fresher,FULL_STACK_ENGINEERING,1,full-stack|fresher|developer
+Software Engineering,Full Stack Developer,associate full stack developer,FULL_STACK_ENGINEERING,1,full-stack|associate|developer
+Software Engineering,Full Stack Developer,mern stack developer,FULL_STACK_ENGINEERING,1,mern|react|node
+Software Engineering,Full Stack Developer,react node developer,FULL_STACK_ENGINEERING,2,react|node|full-stack
+Software Engineering,Full Stack Developer,java full stack developer,FULL_STACK_ENGINEERING,2,java|full-stack|spring
+Software Engineering,Full Stack Developer,python full stack developer,FULL_STACK_ENGINEERING,2,python|full-stack|django
+Software Engineering,Full Stack Developer,full stack engineer junior,FULL_STACK_ENGINEERING,2,full-stack|engineering|junior
+Software Engineering,Mobile App Developer,junior ios developer,MOBILE_ENGINEERING,1,ios|swift|mobile
+Software Engineering,Mobile App Developer,ios developer swift,MOBILE_ENGINEERING,1,ios|swift|mobile
+Software Engineering,Mobile App Developer,android developer kotlin,MOBILE_ENGINEERING,1,android|kotlin|mobile
+Software Engineering,Mobile App Developer,junior android developer,MOBILE_ENGINEERING,1,android|kotlin|junior
+Software Engineering,Mobile App Developer,flutter developer fresher,MOBILE_ENGINEERING,2,flutter|dart|mobile
+Software Engineering,Mobile App Developer,react native developer junior,MOBILE_ENGINEERING,2,react-native|mobile|junior
+Software Engineering,Mobile App Developer,mobile app developer fresher,MOBILE_ENGINEERING,2,mobile|developer|fresher
+Software Engineering,Data Engineer,junior data engineer,DATA_ENGINEERING,1,data|engineering|sql
+Software Engineering,Data Engineer,associate data engineer,DATA_ENGINEERING,1,data|engineering|associate
+Software Engineering,Data Engineer,etl developer fresher,DATA_ENGINEERING,1,etl|data|developer
+Software Engineering,Data Engineer,sql data engineer,DATA_ENGINEERING,2,sql|data|engineering
+Software Engineering,Data Engineer,spark developer junior,DATA_ENGINEERING,2,spark|data|junior
+Software Engineering,Data Engineer,kafka data engineer,DATA_ENGINEERING,2,kafka|data|engineering
+Software Engineering,Data Engineer,airflow data engineer,DATA_ENGINEERING,2,airflow|data|engineering
+Software Engineering,Data Engineer,data pipeline engineer,DATA_ENGINEERING,2,data-pipeline|engineering|etl
+Software Engineering,Machine Learning Engineer,machine learning engineer fresher,MACHINE_LEARNING,1,machine-learning|python|fresher
+Software Engineering,Machine Learning Engineer,associate ml engineer,MACHINE_LEARNING,1,ml|associate|engineering
+Software Engineering,Machine Learning Engineer,junior machine learning engineer,MACHINE_LEARNING,1,machine-learning|junior|engineering
+Software Engineering,Machine Learning Engineer,ml engineer python,MACHINE_LEARNING,2,ml|python|engineering
+Software Engineering,Machine Learning Engineer,ai engineer fresher,MACHINE_LEARNING,2,ai|engineering|fresher
+Software Engineering,Machine Learning Engineer,deep learning engineer junior,MACHINE_LEARNING,2,deep-learning|junior|engineering
+Software Engineering,Machine Learning Engineer,computer vision engineer fresher,MACHINE_LEARNING,2,computer-vision|fresher|engineering
+Software Engineering,Machine Learning Engineer,nlp engineer fresher,MACHINE_LEARNING,2,nlp|fresher|engineering
+Software Engineering,Data Scientist,junior data scientist,DATA_SCIENCE,1,data-science|junior|python
+Software Engineering,Data Scientist,data scientist fresher,DATA_SCIENCE,1,data-science|fresher|python
+Software Engineering,Data Scientist,associate data scientist,DATA_SCIENCE,1,data-science|associate|python
+Software Engineering,Data Scientist,python data scientist,DATA_SCIENCE,2,data-science|python|modeling
+Software Engineering,Data Scientist,data analyst machine learning,DATA_SCIENCE,2,data-analyst|machine-learning|python
+Software Engineering,Data Scientist,predictive modeling analyst,DATA_SCIENCE,2,predictive-modeling|analyst|data-science
+Software Engineering,DevOps Engineer,junior devops engineer,DEVOPS_AND_CLOUD,1,devops|cloud|junior
+Software Engineering,DevOps Engineer,associate devops engineer,DEVOPS_AND_CLOUD,1,devops|cloud|associate
+Software Engineering,DevOps Engineer,devops engineer fresher,DEVOPS_AND_CLOUD,1,devops|cloud|fresher
+Software Engineering,DevOps Engineer,ci cd engineer,DEVOPS_AND_CLOUD,2,ci-cd|devops|automation
+Software Engineering,DevOps Engineer,docker kubernetes engineer,DEVOPS_AND_CLOUD,2,docker|kubernetes|devops
+Software Engineering,DevOps Engineer,cloud devops engineer,DEVOPS_AND_CLOUD,2,cloud|devops|automation
+Software Engineering,DevOps Engineer,jenkins engineer,DEVOPS_AND_CLOUD,2,jenkins|ci-cd|devops
+Software Engineering,Site Reliability Engineer,junior site reliability engineer,SITE_RELIABILITY,1,sre|observability|production
+Software Engineering,Site Reliability Engineer,associate sre,SITE_RELIABILITY,1,sre|associate|production
+Software Engineering,Site Reliability Engineer,sre fresher,SITE_RELIABILITY,1,sre|fresher|production
+Software Engineering,Site Reliability Engineer,reliability engineer,SITE_RELIABILITY,2,reliability|production|operations
+Software Engineering,Site Reliability Engineer,observability engineer,SITE_RELIABILITY,2,observability|sre|monitoring
+Software Engineering,Site Reliability Engineer,production support engineer,SITE_RELIABILITY,2,production-support|operations|sre
+Software Engineering,Cybersecurity Analyst,cybersecurity analyst fresher,CYBERSECURITY,1,cybersecurity|security|fresher
+Software Engineering,Cybersecurity Analyst,soc analyst l1,CYBERSECURITY,1,soc|security|analyst
+Software Engineering,Cybersecurity Analyst,security analyst fresher,CYBERSECURITY,1,security|analyst|fresher
+Software Engineering,Cybersecurity Analyst,information security analyst,CYBERSECURITY,2,information-security|analyst|security
+Software Engineering,Cybersecurity Analyst,vulnerability analyst,CYBERSECURITY,2,vulnerability|security|analyst
+Software Engineering,Cybersecurity Analyst,junior penetration tester,CYBERSECURITY,2,penetration-testing|security|junior
+Software Engineering,Cybersecurity Analyst,grc analyst,CYBERSECURITY,2,grc|security|risk
+Software Engineering,Cybersecurity Analyst,iam analyst,CYBERSECURITY,2,iam|security|identity
+Software Engineering,QA / SDET,sdet fresher,QUALITY_ENGINEERING,1,sdet|automation|testing
+Software Engineering,QA / SDET,junior sdet,QUALITY_ENGINEERING,1,sdet|automation|junior
+Software Engineering,QA / SDET,qa automation engineer,QUALITY_ENGINEERING,1,qa|automation|testing
+Software Engineering,QA / SDET,selenium automation tester,QUALITY_ENGINEERING,2,selenium|automation|testing
+Software Engineering,QA / SDET,playwright automation tester,QUALITY_ENGINEERING,2,playwright|automation|testing
+Software Engineering,QA / SDET,software test engineer fresher,QUALITY_ENGINEERING,2,testing|software-test|fresher
+Software Engineering,QA / SDET,automation test engineer,QUALITY_ENGINEERING,2,automation|testing|qa
+Software Engineering,Business Analyst,technical business analyst,BUSINESS_ANALYSIS,1,business-analyst|technical|requirements
+Software Engineering,Business Analyst,junior business analyst,BUSINESS_ANALYSIS,1,business-analyst|junior|requirements
+Software Engineering,Business Analyst,business analyst fresher,BUSINESS_ANALYSIS,1,business-analyst|fresher|requirements
+Software Engineering,Business Analyst,product business analyst,BUSINESS_ANALYSIS,2,product|business-analyst|requirements
+Software Engineering,Business Analyst,functional analyst,BUSINESS_ANALYSIS,2,functional|analyst|requirements
+Software Engineering,Business Analyst,requirements analyst,BUSINESS_ANALYSIS,2,requirements|analyst|business-analysis
+Software Engineering,Associate Product Manager,associate product manager,PRODUCT_MANAGEMENT,1,product|management|associate
+Software Engineering,Associate Product Manager,apm,PRODUCT_MANAGEMENT,1,product|management|apm
+Software Engineering,Associate Product Manager,product analyst,PRODUCT_MANAGEMENT,1,product|analyst|management
+Software Engineering,Associate Product Manager,product manager intern,PRODUCT_MANAGEMENT,2,product|intern|management
+Software Engineering,Associate Product Manager,junior product manager,PRODUCT_MANAGEMENT,2,product|junior|management
+Software Engineering,Associate Product Manager,product operations analyst,PRODUCT_MANAGEMENT,2,product-operations|analyst|management
+Graphic Design,Graphic Design All,junior graphic designer,GENERAL_DESIGN,1,graphic-design|junior|creative
+Graphic Design,Graphic Design All,graphic designer fresher,GENERAL_DESIGN,1,graphic-design|fresher|creative
+Graphic Design,Graphic Design All,visual designer,VISUAL_DESIGN,1,visual-design|creative|branding
+Graphic Design,Graphic Design All,associate designer,GENERAL_DESIGN,2,design|associate|creative
+Graphic Design,Graphic Design All,brand designer,BRAND_IDENTITY,2,brand-design|identity|creative
+Graphic Design,Graphic Design All,ui designer,UI_DESIGN,2,ui|figma|interface
+Graphic Design,Graphic Design All,product designer,PRODUCT_DESIGN,2,product-design|figma|ux
+Graphic Design,Graphic Design All,motion graphics designer,MOTION_GRAPHICS,3,motion|after-effects|animation
+Graphic Design,Visual Designer,junior visual designer,VISUAL_DESIGN,1,visual-design|junior|creative
+Graphic Design,Visual Designer,visual designer,VISUAL_DESIGN,1,visual-design|creative|marketing
+Graphic Design,Visual Designer,digital visual designer,VISUAL_DESIGN,1,visual-design|digital|creative
+Graphic Design,Visual Designer,creative visualizer,VISUAL_DESIGN,2,creative|visualizer|marketing
+Graphic Design,Visual Designer,junior visualizer,VISUAL_DESIGN,2,visualizer|junior|creative
+Graphic Design,Visual Designer,marketing designer,VISUAL_DESIGN,2,marketing|designer|visual
+Graphic Design,Visual Designer,social media designer,VISUAL_DESIGN,2,social-media|designer|visual
+Graphic Design,Brand Designer,associate brand designer,BRAND_IDENTITY,1,brand-design|associate|identity
+Graphic Design,Brand Designer,junior brand designer,BRAND_IDENTITY,1,brand-design|junior|identity
+Graphic Design,Brand Designer,brand identity designer,BRAND_IDENTITY,1,brand-identity|designer|identity
+Graphic Design,Brand Designer,logo designer,BRAND_IDENTITY,2,logo|brand-design|identity
+Graphic Design,Brand Designer,brand communication designer,BRAND_IDENTITY,2,brand-communication|designer|identity
+Graphic Design,Brand Designer,visual identity designer,BRAND_IDENTITY,2,visual-identity|designer|branding
+Graphic Design,UI Designer,junior ui designer,UI_DESIGN,1,ui|figma|interface
+Graphic Design,UI Designer,ui designer figma,UI_DESIGN,1,ui|figma|design-system
+Graphic Design,UI Designer,app ui designer,UI_DESIGN,1,ui|app-design|interface
+Graphic Design,UI Designer,web ui designer,UI_DESIGN,2,ui|web-design|interface
+Graphic Design,UI Designer,interface designer,UI_DESIGN,2,interface|ui|design
+Graphic Design,UI Designer,design system designer junior,UI_DESIGN,2,design-system|ui|junior
+Graphic Design,UX Designer,junior ux designer,UX_DESIGN,1,ux|junior|research
+Graphic Design,UX Designer,ux designer fresher,UX_DESIGN,1,ux|fresher|research
+Graphic Design,UX Designer,associate ux designer,UX_DESIGN,1,ux|associate|research
+Graphic Design,UX Designer,ux researcher junior,UX_DESIGN,2,ux-research|junior|design
+Graphic Design,UX Designer,user experience designer,UX_DESIGN,2,user-experience|ux|design
+Graphic Design,UX Designer,wireframe prototype designer,UX_DESIGN,2,wireframe|prototype|ux
+Graphic Design,Product Designer,junior product designer,PRODUCT_DESIGN,1,product-design|junior|figma
+Graphic Design,Product Designer,product designer fresher,PRODUCT_DESIGN,1,product-design|fresher|figma
+Graphic Design,Product Designer,associate product designer,PRODUCT_DESIGN,1,product-design|associate|figma
+Graphic Design,Product Designer,figma product designer,PRODUCT_DESIGN,2,figma|product-design|design-system
+Graphic Design,Product Designer,digital product designer,PRODUCT_DESIGN,2,product-design|digital|ux
+Graphic Design,Product Designer,saas product designer,PRODUCT_DESIGN,2,saas|product-design|ux
+Graphic Design,Motion Graphics Designer,junior motion graphics designer,MOTION_GRAPHICS,1,motion|graphics|junior
+Graphic Design,Motion Graphics Designer,motion designer,MOTION_GRAPHICS,1,motion|design|animation
+Graphic Design,Motion Graphics Designer,after effects designer,MOTION_GRAPHICS,1,after-effects|motion|animation
+Graphic Design,Motion Graphics Designer,video motion designer,MOTION_GRAPHICS,2,video|motion|animation
+Graphic Design,Motion Graphics Designer,2d motion graphics designer,MOTION_GRAPHICS,2,2d|motion|graphics
+Graphic Design,Motion Graphics Designer,animation designer,MOTION_GRAPHICS,2,animation|motion|design
+Graphic Design,Packaging Designer,junior packaging designer,PACKAGING_AND_PRINT,1,packaging|junior|print
+Graphic Design,Packaging Designer,packaging designer,PACKAGING_AND_PRINT,1,packaging|print|design
+Graphic Design,Packaging Designer,print production artist,PACKAGING_AND_PRINT,1,print|production|packaging
+Graphic Design,Packaging Designer,production artist,PACKAGING_AND_PRINT,2,production|print|design
+Graphic Design,Packaging Designer,dieline packaging designer,PACKAGING_AND_PRINT,2,dieline|packaging|print
+Graphic Design,Packaging Designer,print designer,PACKAGING_AND_PRINT,2,print|design|packaging
+Ad Planning,Ad Planning All,media planner,MEDIA_PLANNING,1,media-planning|campaign|ads
+Ad Planning,Ad Planning All,junior media planner,MEDIA_PLANNING,1,media-planning|junior|ads
+Ad Planning,Ad Planning All,digital media planner,DIGITAL_MEDIA,1,digital-media|planning|ads
+Ad Planning,Ad Planning All,performance marketing executive,PERFORMANCE_MARKETING,1,performance|paid-media|campaign
+Ad Planning,Ad Planning All,campaign analyst,MEDIA_PLANNING,2,campaign|analyst|media
+Ad Planning,Ad Planning All,ad operations executive,PROGRAMMATIC,2,ad-ops|programmatic|campaign
+Ad Planning,Ad Planning All,programmatic trader,PROGRAMMATIC,2,programmatic|trader|media
+Ad Planning,Ad Planning All,media buying executive,MEDIA_PLANNING,2,media-buying|planning|ads
+Ad Planning,Media Planner,junior media planner,MEDIA_PLANNING,1,media-planning|junior|ads
+Ad Planning,Media Planner,media planner,MEDIA_PLANNING,1,media-planning|campaign|ads
+Ad Planning,Media Planner,media planning executive,MEDIA_PLANNING,1,media-planning|executive|ads
+Ad Planning,Media Planner,associate media planner,MEDIA_PLANNING,2,media-planning|associate|strategy
+Ad Planning,Media Planner,media strategy analyst,MEDIA_PLANNING,2,media-strategy|analyst|campaign
+Ad Planning,Media Planner,campaign planner,MEDIA_PLANNING,2,campaign|planner|media
+Ad Planning,Digital Media Planner,digital media planner,DIGITAL_MEDIA,1,digital-media|planning|ads
+Ad Planning,Digital Media Planner,digital media executive,DIGITAL_MEDIA,1,digital-media|executive|ads
+Ad Planning,Digital Media Planner,digital marketing analyst,DIGITAL_MEDIA,1,digital-marketing|analyst|media
+Ad Planning,Digital Media Planner,paid media analyst,DIGITAL_MEDIA,2,paid-media|analyst|performance
+Ad Planning,Digital Media Planner,social media planner,DIGITAL_MEDIA,2,social-media|planner|ads
+Ad Planning,Digital Media Planner,youtube ads specialist,DIGITAL_MEDIA,2,youtube-ads|digital-media|campaign
+Ad Planning,Digital Media Planner,search ads specialist,DIGITAL_MEDIA,2,search-ads|digital-media|campaign
+Ad Planning,Performance Marketing,performance marketing executive,PERFORMANCE_MARKETING,1,performance|paid-media|campaign
+Ad Planning,Performance Marketing,performance marketing analyst,PERFORMANCE_MARKETING,1,performance|analyst|paid-media
+Ad Planning,Performance Marketing,paid media executive,PERFORMANCE_MARKETING,1,paid-media|executive|campaign
+Ad Planning,Performance Marketing,google ads specialist,PERFORMANCE_MARKETING,2,google-ads|performance|campaign
+Ad Planning,Performance Marketing,meta ads specialist,PERFORMANCE_MARKETING,2,meta-ads|performance|campaign
+Ad Planning,Performance Marketing,roas analyst,PERFORMANCE_MARKETING,2,roas|analyst|performance
+Ad Planning,Performance Marketing,growth marketing analyst,PERFORMANCE_MARKETING,2,growth-marketing|analyst|performance
+Ad Planning,Programmatic Trader,programmatic trader,PROGRAMMATIC,1,programmatic|trader|media
+Ad Planning,Programmatic Trader,programmatic analyst,PROGRAMMATIC,1,programmatic|analyst|media
+Ad Planning,Programmatic Trader,programmatic media buyer,PROGRAMMATIC,1,programmatic|media-buying|ads
+Ad Planning,Programmatic Trader,dv360 specialist,PROGRAMMATIC,2,dv360|programmatic|campaign
+Ad Planning,Programmatic Trader,ad operations analyst,PROGRAMMATIC,2,ad-ops|analyst|programmatic
+Ad Planning,Programmatic Trader,ad ops executive,PROGRAMMATIC,2,ad-ops|executive|programmatic
+Ad Planning,OTT / CTV Specialist,ott media planner,OTT_AND_CTV,1,ott|media-planning|video
+Ad Planning,OTT / CTV Specialist,ctv advertising specialist,OTT_AND_CTV,1,ctv|advertising|video
+Ad Planning,OTT / CTV Specialist,connected tv media planner,OTT_AND_CTV,1,connected-tv|media-planning|video
+Ad Planning,OTT / CTV Specialist,video advertising specialist,OTT_AND_CTV,2,video-advertising|ott|campaign
+Ad Planning,OTT / CTV Specialist,streaming ads specialist,OTT_AND_CTV,2,streaming|ads|video
+Ad Planning,OOH Coordinator,ooh coordinator,OOH_MEDIA,1,ooh|outdoor|media
+Ad Planning,OOH Coordinator,out of home media planner,OOH_MEDIA,1,ooh|media-planning|outdoor
+Ad Planning,OOH Coordinator,outdoor media executive,OOH_MEDIA,1,outdoor|media|executive
+Ad Planning,OOH Coordinator,billboard media planner,OOH_MEDIA,2,billboard|ooh|planning
+Ad Planning,OOH Coordinator,transit media planner,OOH_MEDIA,2,transit|ooh|planning
+Ad Planning,OOH Coordinator,airport media planner,OOH_MEDIA,2,airport|ooh|planning
+Ad Planning,Broadcast Planner,broadcast planner,BROADCAST_MEDIA,1,broadcast|tv|radio
+Ad Planning,Broadcast Planner,tv media planner,BROADCAST_MEDIA,1,tv|media-planning|broadcast
+Ad Planning,Broadcast Planner,radio media planner,BROADCAST_MEDIA,1,radio|media-planning|broadcast
+Ad Planning,Broadcast Planner,broadcast media executive,BROADCAST_MEDIA,2,broadcast|executive|media
+Ad Planning,Broadcast Planner,tv buying executive,BROADCAST_MEDIA,2,tv-buying|broadcast|media
+Ad Planning,Print Media Analyst,print media analyst,PRINT_MEDIA,1,print|media|analyst
+Ad Planning,Print Media Analyst,print media planner,PRINT_MEDIA,1,print|media-planning|analyst
+Ad Planning,Print Media Analyst,newspaper media planner,PRINT_MEDIA,1,newspaper|print|planning
+Ad Planning,Print Media Analyst,magazine media planner,PRINT_MEDIA,2,magazine|print|planning
+Ad Planning,Print Media Analyst,circulation analyst,PRINT_MEDIA,2,circulation|print|analyst

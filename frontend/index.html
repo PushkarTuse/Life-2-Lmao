@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Life&#178;? - Multi-Domain Job Discovery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Instrument+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <main class="screen" id="screen-idle">
+    <header class="brand">
+      <span class="brand-mark">Life<sup>2</sup> ?</span>
+      <span class="brand-pill" id="api-status-pill">Checking API</span>
+    </header>
+
+    <section class="hero">
+      <p class="hero-eyebrow">Fresh openings - selectable window - LinkedIn public</p>
+      <h1 class="hero-headline">
+        Curate your<br />
+        <em>next move.</em>
+      </h1>
+      <p class="hero-sub">
+        A job discovery assistant for finance, software engineering, graphic design, and ad planning roles.
+        It curates recent LinkedIn openings, ranks them for relevance, prestige, freshness, and salary signal,
+        then exports a clean Excel workbook.
+      </p>
+      <div class="hero-note-card">
+        <p class="hero-note-developed">Developed by Pushkar Tuse</p>
+        <p class="hero-note-record">
+          World Record Holder: Developer who commits the most number of mistakes in all aspects of life
+        </p>
+        <p class="hero-note-feedback">
+          So please drop your feedback for improvements at
+          <a class="hero-note-email" id="feedback-email-link" href="mailto:raxalino@gmail.com">raxalino@gmail.com</a>
+          <span class="hero-note-feedback-note">(Feedback placeholder)</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="card glass">
+      <div class="form-row">
+        <label class="form-label" for="domain-select">Domain</label>
+        <div class="select-wrap">
+          <select id="domain-select" class="form-select">
+            <option value="Finance">Finance</option>
+            <option value="Software Engineering" selected>Software Engineering</option>
+            <option value="Graphic Design">Graphic Design</option>
+            <option value="Ad Planning">Ad Planning</option>
+          </select>
+          <span class="select-arrow">v</span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label class="form-label" for="role-select">Role set</label>
+        <div class="select-wrap">
+          <select id="role-select" class="form-select">
+            <option value="Software Engineering All" selected>
+              Software Engineering All - broad entry-level software sweep
+            </option>
+            <option value="Backend Engineer">Backend Engineer - Java, Spring, APIs</option>
+            <option value="Frontend Engineer">Frontend Engineer - React, UI, JavaScript</option>
+            <option value="Full Stack Developer">Full Stack Developer - MERN, Java, Python</option>
+            <option value="Mobile App Developer">Mobile App Developer - iOS, Android, Flutter</option>
+            <option value="Data Engineer">Data Engineer - SQL, ETL, pipelines</option>
+            <option value="Machine Learning Engineer">Machine Learning Engineer - ML, AI, Python</option>
+            <option value="Data Scientist">Data Scientist - Python, modeling, analytics</option>
+            <option value="DevOps Engineer">DevOps Engineer - cloud, CI/CD, automation</option>
+            <option value="Site Reliability Engineer">Site Reliability Engineer - SRE, observability</option>
+            <option value="Cybersecurity Analyst">Cybersecurity Analyst - SOC, IAM, security</option>
+            <option value="QA / SDET">QA / SDET - automation testing</option>
+            <option value="Business Analyst">Business Analyst - requirements, functional analysis</option>
+            <option value="Associate Product Manager">Associate Product Manager - APM, product ops</option>
+          </select>
+          <span class="select-arrow">v</span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label class="form-label" for="listing-time-select">Listing window</label>
+        <div class="select-wrap">
+          <select id="listing-time-select" class="form-select">
+            <option value="1">1 hour</option>
+            <option value="6">6 hours</option>
+            <option value="24" selected>24 hours</option>
+            <option value="72">72 hours</option>
+          </select>
+          <span class="select-arrow">v</span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label class="form-label" for="location-input">Location <span class="opt">(optional)</span></label>
+        <input
+          id="location-input"
+          class="form-input"
+          type="text"
+          placeholder="Mumbai, Bengaluru, Delhi NCR, Remote"
+          value="Mumbai"
+        />
+      </div>
+
+      <div class="form-row form-row--inline">
+        <div class="toggle-group">
+          <label class="toggle-label" for="notify-toggle">
+            <span>Browser notification</span>
+            <span class="toggle-hint">Best effort only. Falls back to in-page toast.</span>
+          </label>
+          <button
+            id="notify-toggle"
+            class="toggle"
+            role="switch"
+            aria-checked="true"
+            data-on="true"
+            type="button"
+          >
+            <span class="toggle-thumb"></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="form-row meta-row">
+        <span class="meta-tag">1 h / 6 h / 24 h / 72 h</span>
+        <span class="meta-tag">2 h priority cap</span>
+        <span class="meta-tag">50+ target</span>
+        <span class="meta-tag">XLSX export</span>
+      </div>
+
+      <section class="auth-panel">
+        <div class="auth-copy">
+          <p class="auth-kicker">Google sign-in</p>
+          <p class="auth-body" id="auth-copy">
+            Sign in to run job curation, track your usage, and download your workbook.
+          </p>
+        </div>
+
+        <div class="auth-status-chip hidden" id="auth-status-chip">
+          <div class="auth-status-copy">
+            <span class="auth-status-name" id="auth-status-name">-</span>
+            <span class="auth-status-email" id="auth-status-email">-</span>
+          </div>
+          <button class="auth-link-button" id="btn-signout" type="button">Sign out</button>
+        </div>
+
+        <div class="auth-signin" id="auth-signin">
+          <div id="google-signin-container"></div>
+          <p class="auth-inline-note" id="auth-inline-note">Checking sign-in availability...</p>
+        </div>
+      </section>
+
+      <button class="btn-primary" id="btn-start" type="button">
+        <span class="btn-text">Start Curation</span>
+        <span class="btn-arrow">-&gt;</span>
+      </button>
+
+      <p class="helper-note" id="helper-note">
+        Manual trigger only. The scrape keeps running on the server even if this tab refreshes or closes.
+      </p>
+      <p class="privacy-note" id="privacy-note">
+        We use anonymous usage analytics to improve the tool. Google sign-in is required only to run job curation and view your generated workbook.
+      </p>
+    </section>
+
+    <section class="about-panel glass" aria-labelledby="about-heading">
+      <div class="about-grid">
+        <div class="about-copy">
+          <p class="about-eyebrow">About Us</p>
+          <h2 class="about-heading" id="about-heading">Life<sup>2</sup> ?</h2>
+          <p class="about-description">
+            Life<sup>2</sup> ? curates job discovery across finance, software engineering, graphic design,
+            and ad planning. It expands domain-specific search presets, ranks live listings with transparent
+            heuristics, and exports structured Excel results.
+          </p>
+          <p class="about-caption">Built for faster, cleaner, and smarter job discovery.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="idle-footer">
+      <span>Public LinkedIn only - selectable time window - manual trigger - Excel export</span>
+    </footer>
+  </main>
+
+  <main class="screen hidden" id="screen-running">
+    <header class="brand">
+      <span class="brand-mark">Life<sup>2</sup> ?</span>
+      <span class="brand-pill">Server Run</span>
+    </header>
+
+    <section class="run-card glass">
+      <div class="run-header">
+        <div class="run-pulse">
+          <span class="pulse-dot"></span>
+          <span class="pulse-label" id="display-status-label">RUNNING</span>
+        </div>
+        <span class="run-id-label" id="display-run-id">-</span>
+      </div>
+
+      <div class="phase-display">
+        <span class="phase-icon" id="phase-icon">...</span>
+        <span class="phase-text" id="phase-text">Starting...</span>
+      </div>
+
+      <div class="progress-track">
+        <div class="progress-fill" id="progress-fill" style="width: 0%"></div>
+        <span class="progress-pct" id="progress-pct">0%</span>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-box">
+          <span class="stat-val" id="stat-jobs">0</span>
+          <span class="stat-key">jobs found</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-val" id="stat-urls">0</span>
+          <span class="stat-key">URLs visited</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-val" id="stat-role">-</span>
+          <span class="stat-key">current role</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-val" id="stat-elapsed">0s</span>
+          <span class="stat-key">elapsed</span>
+        </div>
+      </div>
+
+      <div class="phase-timeline" id="phase-timeline">
+        <span class="phase-step" data-phase="starting">Starting</span>
+        <span class="phase-step" data-phase="building_queries">Queries</span>
+        <span class="phase-step" data-phase="listing_fetch">Listings</span>
+        <span class="phase-step" data-phase="detail_fetch">Details</span>
+        <span class="phase-step" data-phase="dedupe">Dedupe</span>
+        <span class="phase-step" data-phase="scoring">Scoring</span>
+        <span class="phase-step" data-phase="exporting">Export</span>
+      </div>
+
+      <div class="run-note">
+        <span>Refresh-safe: this view restores itself from local storage.</span>
+        <span class="run-note-right" id="resume-hint">You can reopen later and resume.</span>
+      </div>
+    </section>
+  </main>
+
+  <main class="screen hidden" id="screen-complete">
+    <header class="brand">
+      <span class="brand-mark">Life<sup>2</sup> ?</span>
+      <span class="brand-pill" id="complete-status-pill">Completed</span>
+    </header>
+
+    <section class="complete-card glass">
+      <div class="complete-badge" id="complete-badge">
+        <span class="badge-icon" id="complete-badge-icon">OK</span>
+        <span class="badge-text" id="complete-badge-text">Run Complete</span>
+      </div>
+
+      <div class="complete-stats">
+        <div class="big-stat">
+          <span class="big-num" id="complete-jobs">-</span>
+          <span class="big-label">ranked jobs exported</span>
+        </div>
+        <div class="sub-stats">
+          <span id="complete-time">-</span> elapsed -
+          <span id="complete-role">-</span> -
+          <span id="complete-status-copy">workbook ready</span>
+        </div>
+      </div>
+
+      <p class="complete-note" id="complete-note">
+        Jobs are sorted by score first, then salary signal. The workbook includes final jobs, raw jobs,
+        run summary, role mapping, and errors.
+      </p>
+
+      <div class="complete-actions">
+        <div class="complete-downloads">
+          <button class="btn-primary" id="btn-download" type="button">
+            <span class="btn-text">Download Excel</span>
+            <span class="btn-arrow">v</span>
+          </button>
+          <button class="btn-secondary" id="btn-download-pdf" type="button">
+            <span class="btn-text" id="btn-download-pdf-text">Download PDF</span>
+          </button>
+          <button class="btn-secondary" id="btn-download-pdf-detailed" type="button">
+            <span class="btn-text" id="btn-download-pdf-detailed-text">Download Detailed PDF (Excel Replica)</span>
+          </button>
+        </div>
+        <button class="btn-ghost" id="btn-again" type="button">Run Again</button>
+      </div>
+    </section>
+  </main>
+
+  <main class="screen hidden" id="screen-failed">
+    <header class="brand">
+      <span class="brand-mark">Life<sup>2</sup> ?</span>
+      <span class="brand-pill status-bad">Failed</span>
+    </header>
+
+    <section class="failed-card glass">
+      <div class="failed-icon">X</div>
+      <h2 class="failed-title">Run failed</h2>
+      <p class="failed-msg" id="failed-msg">An unexpected error occurred.</p>
+      <div class="complete-actions">
+        <button class="btn-primary" id="btn-retry" type="button">Try Again</button>
+        <button class="btn-ghost" id="btn-back" type="button">Back to Start</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript-banner">JavaScript is required to run the Life&#178;? job discovery UI.</div>
+  </noscript>
+
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

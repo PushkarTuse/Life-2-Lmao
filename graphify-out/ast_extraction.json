@@ -1,0 +1,3411 @@
+{
+  "nodes": [
+    {
+      "id": "app_config_py",
+      "label": "config.py",
+      "file_type": "code",
+      "source_file": "app\\config.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_config_settings",
+      "label": "Settings",
+      "file_type": "code",
+      "source_file": "app\\config.py",
+      "source_location": "L12"
+    },
+    {
+      "id": "app_config_get_settings",
+      "label": "get_settings()",
+      "file_type": "code",
+      "source_file": "app\\config.py",
+      "source_location": "L27"
+    },
+    {
+      "id": "app_deps_py",
+      "label": "deps.py",
+      "file_type": "code",
+      "source_file": "app\\deps.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_deps_get_run_repository",
+      "label": "get_run_repository()",
+      "file_type": "code",
+      "source_file": "app\\deps.py",
+      "source_location": "L11"
+    },
+    {
+      "id": "app_deps_get_orchestrator",
+      "label": "get_orchestrator()",
+      "file_type": "code",
+      "source_file": "app\\deps.py",
+      "source_location": "L17"
+    },
+    {
+      "id": "app_main_py",
+      "label": "main.py",
+      "file_type": "code",
+      "source_file": "app\\main.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_main_lifespan",
+      "label": "lifespan()",
+      "file_type": "code",
+      "source_file": "app\\main.py",
+      "source_location": "L14"
+    },
+    {
+      "id": "app_init_py",
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "app\\__init__.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_api_router_py",
+      "label": "router.py",
+      "file_type": "code",
+      "source_file": "app\\api\\router.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_api_init_py",
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "app\\api\\__init__.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_api_routes_health_py",
+      "label": "health.py",
+      "file_type": "code",
+      "source_file": "app\\api\\routes\\health.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "routes_health_healthcheck",
+      "label": "healthcheck()",
+      "file_type": "code",
+      "source_file": "app\\api\\routes\\health.py",
+      "source_location": "L9"
+    },
+    {
+      "id": "app_api_routes_runs_py",
+      "label": "runs.py",
+      "file_type": "code",
+      "source_file": "app\\api\\routes\\runs.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "routes_runs_create_run",
+      "label": "create_run()",
+      "file_type": "code",
+      "source_file": "app\\api\\routes\\runs.py",
+      "source_location": "L13"
+    },
+    {
+      "id": "routes_runs_get_run",
+      "label": "get_run()",
+      "file_type": "code",
+      "source_file": "app\\api\\routes\\runs.py",
+      "source_location": "L21"
+    },
+    {
+      "id": "routes_runs_download_run",
+      "label": "download_run()",
+      "file_type": "code",
+      "source_file": "app\\api\\routes\\runs.py",
+      "source_location": "L30"
+    },
+    {
+      "id": "app_core_logging_py",
+      "label": "logging.py",
+      "file_type": "code",
+      "source_file": "app\\core\\logging.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "core_logging_setup_logging",
+      "label": "setup_logging()",
+      "file_type": "code",
+      "source_file": "app\\core\\logging.py",
+      "source_location": "L7"
+    },
+    {
+      "id": "app_db_repositories_py",
+      "label": "repositories.py",
+      "file_type": "code",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_repositories_runrepository",
+      "label": "RunRepository",
+      "file_type": "code",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L12"
+    },
+    {
+      "id": "db_repositories_runrepository_init",
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L13"
+    },
+    {
+      "id": "db_repositories_runrepository_create_run",
+      "label": ".create_run()",
+      "file_type": "code",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L16"
+    },
+    {
+      "id": "db_repositories_runrepository_update_run",
+      "label": ".update_run()",
+      "file_type": "code",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L34"
+    },
+    {
+      "id": "db_repositories_runrepository_get_run",
+      "label": ".get_run()",
+      "file_type": "code",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L53"
+    },
+    {
+      "id": "db_repositories_runrepository_record_jobs",
+      "label": ".record_jobs()",
+      "file_type": "code",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L68"
+    },
+    {
+      "id": "db_repositories_runrepository_record_error",
+      "label": ".record_error()",
+      "file_type": "code",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L82"
+    },
+    {
+      "id": "app_db_sqlite_py",
+      "label": "sqlite.py",
+      "file_type": "code",
+      "source_file": "app\\db\\sqlite.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "db_sqlite_connect",
+      "label": "connect()",
+      "file_type": "code",
+      "source_file": "app\\db\\sqlite.py",
+      "source_location": "L7"
+    },
+    {
+      "id": "db_sqlite_init_db",
+      "label": "init_db()",
+      "file_type": "code",
+      "source_file": "app\\db\\sqlite.py",
+      "source_location": "L13"
+    },
+    {
+      "id": "app_db_init_py",
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "app\\db\\__init__.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_models_jobs_py",
+      "label": "jobs.py",
+      "file_type": "code",
+      "source_file": "app\\models\\jobs.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "models_jobs_canonicaljob",
+      "label": "CanonicalJob",
+      "file_type": "code",
+      "source_file": "app\\models\\jobs.py",
+      "source_location": "L6"
+    },
+    {
+      "id": "basemodel",
+      "label": "BaseModel",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "app_models_runs_py",
+      "label": "runs.py",
+      "file_type": "code",
+      "source_file": "app\\models\\runs.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "models_runs_runcreaterequest",
+      "label": "RunCreateRequest",
+      "file_type": "code",
+      "source_file": "app\\models\\runs.py",
+      "source_location": "L6"
+    },
+    {
+      "id": "basemodel",
+      "label": "BaseModel",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "models_runs_runrecord",
+      "label": "RunRecord",
+      "file_type": "code",
+      "source_file": "app\\models\\runs.py",
+      "source_location": "L24"
+    },
+    {
+      "id": "app_models_init_py",
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "app\\models\\__init__.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_scrapers_base_py",
+      "label": "base.py",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\base.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "scrapers_base_scrapeerror",
+      "label": "ScrapeError",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\base.py",
+      "source_location": "L12"
+    },
+    {
+      "id": "scrapers_base_scraperesult",
+      "label": "ScrapeResult",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\base.py",
+      "source_location": "L21"
+    },
+    {
+      "id": "scrapers_base_basescraper",
+      "label": "BaseScraper",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\base.py",
+      "source_location": "L27"
+    },
+    {
+      "id": "abc",
+      "label": "ABC",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "scrapers_base_search",
+      "label": "search()",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\base.py",
+      "source_location": "L31"
+    },
+    {
+      "id": "app_scrapers_registry_py",
+      "label": "registry.py",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\registry.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "scrapers_registry_build_scraper_registry",
+      "label": "build_scraper_registry()",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\registry.py",
+      "source_location": "L12"
+    },
+    {
+      "id": "app_scrapers_init_py",
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\__init__.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_scrapers_adapters_generic_bs4_py",
+      "label": "generic_bs4.py",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\adapters\\generic_bs4.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "adapters_generic_bs4_genericbs4scraper",
+      "label": "GenericBs4Scraper",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\adapters\\generic_bs4.py",
+      "source_location": "L9"
+    },
+    {
+      "id": "basescraper",
+      "label": "BaseScraper",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "adapters_generic_bs4_genericbs4scraper_search",
+      "label": ".search()",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\adapters\\generic_bs4.py",
+      "source_location": "L12"
+    },
+    {
+      "id": "app_scrapers_adapters_generic_playwright_py",
+      "label": "generic_playwright.py",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\adapters\\generic_playwright.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "adapters_generic_playwright_genericplaywrightscraper",
+      "label": "GenericPlaywrightScraper",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\adapters\\generic_playwright.py",
+      "source_location": "L9"
+    },
+    {
+      "id": "basescraper",
+      "label": "BaseScraper",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "adapters_generic_playwright_genericplaywrightscraper_search",
+      "label": ".search()",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\adapters\\generic_playwright.py",
+      "source_location": "L12"
+    },
+    {
+      "id": "app_scrapers_adapters_greenhouse_py",
+      "label": "greenhouse.py",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\adapters\\greenhouse.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "adapters_greenhouse_greenhousescraper",
+      "label": "GreenhouseScraper",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\adapters\\greenhouse.py",
+      "source_location": "L9"
+    },
+    {
+      "id": "basescraper",
+      "label": "BaseScraper",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "adapters_greenhouse_greenhousescraper_search",
+      "label": ".search()",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\adapters\\greenhouse.py",
+      "source_location": "L12"
+    },
+    {
+      "id": "app_scrapers_adapters_lever_py",
+      "label": "lever.py",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\adapters\\lever.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "adapters_lever_leverscraper",
+      "label": "LeverScraper",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\adapters\\lever.py",
+      "source_location": "L9"
+    },
+    {
+      "id": "basescraper",
+      "label": "BaseScraper",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "adapters_lever_leverscraper_search",
+      "label": ".search()",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\adapters\\lever.py",
+      "source_location": "L12"
+    },
+    {
+      "id": "app_scrapers_adapters_linkedin_public_py",
+      "label": "linkedin_public.py",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\adapters\\linkedin_public.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "adapters_linkedin_public_linkedinpublicscraper",
+      "label": "LinkedInPublicScraper",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\adapters\\linkedin_public.py",
+      "source_location": "L10"
+    },
+    {
+      "id": "basescraper",
+      "label": "BaseScraper",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "adapters_linkedin_public_linkedinpublicscraper_search",
+      "label": ".search()",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\adapters\\linkedin_public.py",
+      "source_location": "L13"
+    },
+    {
+      "id": "adapters_linkedin_public_linkedinpublicscraper_build_search_urls",
+      "label": ".build_search_urls()",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\adapters\\linkedin_public.py",
+      "source_location": "L17"
+    },
+    {
+      "id": "app_scrapers_adapters_workday_py",
+      "label": "workday.py",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\adapters\\workday.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "adapters_workday_workdayscraper",
+      "label": "WorkdayScraper",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\adapters\\workday.py",
+      "source_location": "L9"
+    },
+    {
+      "id": "basescraper",
+      "label": "BaseScraper",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "adapters_workday_workdayscraper_search",
+      "label": ".search()",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\adapters\\workday.py",
+      "source_location": "L12"
+    },
+    {
+      "id": "app_scrapers_adapters_init_py",
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "app\\scrapers\\adapters\\__init__.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "adapters_init_rationale_1",
+      "label": "Concrete scraper adapters.",
+      "file_type": "rationale",
+      "source_file": "app\\scrapers\\adapters\\__init__.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_services_deduper_py",
+      "label": "deduper.py",
+      "file_type": "code",
+      "source_file": "app\\services\\deduper.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_deduper_dedupe_jobs",
+      "label": "dedupe_jobs()",
+      "file_type": "code",
+      "source_file": "app\\services\\deduper.py",
+      "source_location": "L15"
+    },
+    {
+      "id": "services_deduper_rank_job",
+      "label": "_rank_job()",
+      "file_type": "code",
+      "source_file": "app\\services\\deduper.py",
+      "source_location": "L24"
+    },
+    {
+      "id": "app_services_exporter_py",
+      "label": "exporter.py",
+      "file_type": "code",
+      "source_file": "app\\services\\exporter.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_exporter_write_workbook",
+      "label": "write_workbook()",
+      "file_type": "code",
+      "source_file": "app\\services\\exporter.py",
+      "source_location": "L10"
+    },
+    {
+      "id": "services_exporter_job_to_row",
+      "label": "_job_to_row()",
+      "file_type": "code",
+      "source_file": "app\\services\\exporter.py",
+      "source_location": "L65"
+    },
+    {
+      "id": "app_services_normalizer_py",
+      "label": "normalizer.py",
+      "file_type": "code",
+      "source_file": "app\\services\\normalizer.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_normalizer_normalize_job",
+      "label": "normalize_job()",
+      "file_type": "code",
+      "source_file": "app\\services\\normalizer.py",
+      "source_location": "L10"
+    },
+    {
+      "id": "app_services_orchestrator_py",
+      "label": "orchestrator.py",
+      "file_type": "code",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_orchestrator_runorchestrator",
+      "label": "RunOrchestrator",
+      "file_type": "code",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L20"
+    },
+    {
+      "id": "services_orchestrator_runorchestrator_init",
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L21"
+    },
+    {
+      "id": "services_orchestrator_runorchestrator_create_run",
+      "label": ".create_run()",
+      "file_type": "code",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L25"
+    },
+    {
+      "id": "services_orchestrator_runorchestrator_get_run",
+      "label": ".get_run()",
+      "file_type": "code",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L36"
+    },
+    {
+      "id": "services_orchestrator_runorchestrator_execute_run",
+      "label": ".execute_run()",
+      "file_type": "code",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L39"
+    },
+    {
+      "id": "services_orchestrator_runorchestrator_select_scrapers",
+      "label": "._select_scrapers()",
+      "file_type": "code",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L88"
+    },
+    {
+      "id": "services_orchestrator_runorchestrator_score_and_sort",
+      "label": "._score_and_sort()",
+      "file_type": "code",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L96"
+    },
+    {
+      "id": "app_services_query_builder_py",
+      "label": "query_builder.py",
+      "file_type": "code",
+      "source_file": "app\\services\\query_builder.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_query_builder_build_queries",
+      "label": "build_queries()",
+      "file_type": "code",
+      "source_file": "app\\services\\query_builder.py",
+      "source_location": "L13"
+    },
+    {
+      "id": "services_query_builder_expand_role",
+      "label": "_expand_role()",
+      "file_type": "code",
+      "source_file": "app\\services\\query_builder.py",
+      "source_location": "L33"
+    },
+    {
+      "id": "services_query_builder_unique_preserving_order",
+      "label": "_unique_preserving_order()",
+      "file_type": "code",
+      "source_file": "app\\services\\query_builder.py",
+      "source_location": "L38"
+    },
+    {
+      "id": "app_services_scorer_py",
+      "label": "scorer.py",
+      "file_type": "code",
+      "source_file": "app\\services\\scorer.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_scorer_score_job",
+      "label": "score_job()",
+      "file_type": "code",
+      "source_file": "app\\services\\scorer.py",
+      "source_location": "L9"
+    },
+    {
+      "id": "services_scorer_is_recent",
+      "label": "_is_recent()",
+      "file_type": "code",
+      "source_file": "app\\services\\scorer.py",
+      "source_location": "L50"
+    },
+    {
+      "id": "services_scorer_is_within_seconds",
+      "label": "_is_within_seconds()",
+      "file_type": "code",
+      "source_file": "app\\services\\scorer.py",
+      "source_location": "L58"
+    },
+    {
+      "id": "services_scorer_parse_datetime",
+      "label": "_parse_datetime()",
+      "file_type": "code",
+      "source_file": "app\\services\\scorer.py",
+      "source_location": "L66"
+    },
+    {
+      "id": "app_services_search_urls_py",
+      "label": "search_urls.py",
+      "file_type": "code",
+      "source_file": "app\\services\\search_urls.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "services_search_urls_build_linkedin_search_url",
+      "label": "build_linkedin_search_url()",
+      "file_type": "code",
+      "source_file": "app\\services\\search_urls.py",
+      "source_location": "L9"
+    },
+    {
+      "id": "services_search_urls_build_linkedin_guest_listing_url",
+      "label": "build_linkedin_guest_listing_url()",
+      "file_type": "code",
+      "source_file": "app\\services\\search_urls.py",
+      "source_location": "L26"
+    },
+    {
+      "id": "app_services_init_py",
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "app\\services\\__init__.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_utils_dates_py",
+      "label": "dates.py",
+      "file_type": "code",
+      "source_file": "app\\utils\\dates.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_dates_utc_now_iso",
+      "label": "utc_now_iso()",
+      "file_type": "code",
+      "source_file": "app\\utils\\dates.py",
+      "source_location": "L6"
+    },
+    {
+      "id": "app_utils_hashing_py",
+      "label": "hashing.py",
+      "file_type": "code",
+      "source_file": "app\\utils\\hashing.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_hashing_stable_job_hash",
+      "label": "stable_job_hash()",
+      "file_type": "code",
+      "source_file": "app\\utils\\hashing.py",
+      "source_location": "L6"
+    },
+    {
+      "id": "app_utils_salary_py",
+      "label": "salary.py",
+      "file_type": "code",
+      "source_file": "app\\utils\\salary.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_salary_parse_salary_text",
+      "label": "parse_salary_text()",
+      "file_type": "code",
+      "source_file": "app\\utils\\salary.py",
+      "source_location": "L6"
+    },
+    {
+      "id": "app_utils_text_py",
+      "label": "text.py",
+      "file_type": "code",
+      "source_file": "app\\utils\\text.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_text_normalize_whitespace",
+      "label": "normalize_whitespace()",
+      "file_type": "code",
+      "source_file": "app\\utils\\text.py",
+      "source_location": "L6"
+    },
+    {
+      "id": "app_utils_urls_py",
+      "label": "urls.py",
+      "file_type": "code",
+      "source_file": "app\\utils\\urls.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_urls_canonicalize_url",
+      "label": "canonicalize_url()",
+      "file_type": "code",
+      "source_file": "app\\utils\\urls.py",
+      "source_location": "L6"
+    },
+    {
+      "id": "app_utils_init_py",
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "app\\utils\\__init__.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "tests_test_deduper_py",
+      "label": "test_deduper.py",
+      "file_type": "code",
+      "source_file": "tests\\test_deduper.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "tests_test_deduper_test_deduper_prefers_higher_priority_source",
+      "label": "test_deduper_prefers_higher_priority_source()",
+      "file_type": "code",
+      "source_file": "tests\\test_deduper.py",
+      "source_location": "L5"
+    },
+    {
+      "id": "tests_test_query_builder_py",
+      "label": "test_query_builder.py",
+      "file_type": "code",
+      "source_file": "tests\\test_query_builder.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "tests_test_query_builder_test_query_builder_expands_role_aliases_and_locations",
+      "label": "test_query_builder_expands_role_aliases_and_locations()",
+      "file_type": "code",
+      "source_file": "tests\\test_query_builder.py",
+      "source_location": "L4"
+    },
+    {
+      "id": "tests_test_search_urls_py",
+      "label": "test_search_urls.py",
+      "file_type": "code",
+      "source_file": "tests\\test_search_urls.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "tests_test_search_urls_test_linkedin_search_url_uses_time_window_and_recent_sort",
+      "label": "test_linkedin_search_url_uses_time_window_and_recent_sort()",
+      "file_type": "code",
+      "source_file": "tests\\test_search_urls.py",
+      "source_location": "L4"
+    },
+    {
+      "id": "tests_test_search_urls_test_linkedin_guest_listing_url_supports_two_hour_boost_window",
+      "label": "test_linkedin_guest_listing_url_supports_two_hour_boost_window()",
+      "file_type": "code",
+      "source_file": "tests\\test_search_urls.py",
+      "source_location": "L16"
+    },
+    {
+      "id": "tests_init_py",
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "tests\\__init__.py",
+      "source_location": "L1"
+    }
+  ],
+  "edges": [
+    {
+      "source": "app_config_py",
+      "target": "os",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\config.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_config_py",
+      "target": "dataclasses",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\config.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "app_config_py",
+      "target": "functools",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\config.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app_config_py",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\config.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_config_py",
+      "target": "app_config_settings",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\config.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "app_config_py",
+      "target": "app_config_get_settings",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\config.py",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "app_config_get_settings",
+      "target": "app_config_settings",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\config.py",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "app_deps_py",
+      "target": "functools",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\deps.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_deps_py",
+      "target": "app_config",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\deps.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app_deps_py",
+      "target": "app_db_repositories",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\deps.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_deps_py",
+      "target": "app_services_orchestrator",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\deps.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "app_deps_py",
+      "target": "app_deps_get_run_repository",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\deps.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "app_deps_py",
+      "target": "app_deps_get_orchestrator",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\deps.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "app_deps_get_orchestrator",
+      "target": "app_deps_get_run_repository",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\deps.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "app_main_py",
+      "target": "contextlib",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\main.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_main_py",
+      "target": "fastapi",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\main.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app_main_py",
+      "target": "app_api_router",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\main.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "app_main_py",
+      "target": "app_config",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\main.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "app_main_py",
+      "target": "app_core_logging",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\main.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "app_main_py",
+      "target": "app_db_sqlite",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\main.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "app_main_py",
+      "target": "app_main_lifespan",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\main.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_router_py",
+      "target": "fastapi",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\api\\router.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_router_py",
+      "target": "app_api_routes_health",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\api\\router.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_router_py",
+      "target": "app_api_routes_runs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\api\\router.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_routes_health_py",
+      "target": "fastapi",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\api\\routes\\health.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_routes_health_py",
+      "target": "routes_health_healthcheck",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\api\\routes\\health.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_routes_runs_py",
+      "target": "fastapi",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\api\\routes\\runs.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_routes_runs_py",
+      "target": "fastapi_responses",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\api\\routes\\runs.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_routes_runs_py",
+      "target": "app_deps",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\api\\routes\\runs.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_routes_runs_py",
+      "target": "app_models_runs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\api\\routes\\runs.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_routes_runs_py",
+      "target": "routes_runs_create_run",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\api\\routes\\runs.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_routes_runs_py",
+      "target": "routes_runs_get_run",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\api\\routes\\runs.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_routes_runs_py",
+      "target": "routes_runs_download_run",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\api\\routes\\runs.py",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "routes_runs_download_run",
+      "target": "routes_runs_get_run",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\api\\routes\\runs.py",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "app_core_logging_py",
+      "target": "logging",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\core\\logging.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_core_logging_py",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\core\\logging.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "app_core_logging_py",
+      "target": "core_logging_setup_logging",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\core\\logging.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "app_db_repositories_py",
+      "target": "json",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_db_repositories_py",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "app_db_repositories_py",
+      "target": "app_db_sqlite",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_db_repositories_py",
+      "target": "app_models_jobs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "app_db_repositories_py",
+      "target": "app_models_runs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "app_db_repositories_py",
+      "target": "app_utils_dates",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "app_db_repositories_py",
+      "target": "db_repositories_runrepository",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "db_repositories_runrepository",
+      "target": "db_repositories_runrepository_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "db_repositories_runrepository",
+      "target": "db_repositories_runrepository_create_run",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "db_repositories_runrepository",
+      "target": "db_repositories_runrepository_update_run",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "db_repositories_runrepository",
+      "target": "db_repositories_runrepository_get_run",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "db_repositories_runrepository",
+      "target": "db_repositories_runrepository_record_jobs",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "db_repositories_runrepository",
+      "target": "db_repositories_runrepository_record_error",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "app_db_sqlite_py",
+      "target": "sqlite3",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\db\\sqlite.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_db_sqlite_py",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\db\\sqlite.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "app_db_sqlite_py",
+      "target": "db_sqlite_connect",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\db\\sqlite.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "app_db_sqlite_py",
+      "target": "db_sqlite_init_db",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\db\\sqlite.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "db_sqlite_init_db",
+      "target": "db_sqlite_connect",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\db\\sqlite.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "app_models_jobs_py",
+      "target": "pydantic",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\models\\jobs.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_models_jobs_py",
+      "target": "models_jobs_canonicaljob",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\models\\jobs.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "models_jobs_canonicaljob",
+      "target": "basemodel",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\models\\jobs.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_models_runs_py",
+      "target": "pydantic",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\models\\runs.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_models_runs_py",
+      "target": "models_runs_runcreaterequest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\models\\runs.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "models_runs_runcreaterequest",
+      "target": "basemodel",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\models\\runs.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_models_runs_py",
+      "target": "models_runs_runrecord",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\models\\runs.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "models_runs_runrecord",
+      "target": "basemodel",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\models\\runs.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_base_py",
+      "target": "abc",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\base.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_base_py",
+      "target": "dataclasses",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\base.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_base_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\base.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_base_py",
+      "target": "app_models_jobs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\base.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_base_py",
+      "target": "app_models_runs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\base.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_base_py",
+      "target": "scrapers_base_scrapeerror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\base.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_base_py",
+      "target": "scrapers_base_scraperesult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\base.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_base_py",
+      "target": "scrapers_base_basescraper",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\base.py",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "scrapers_base_basescraper",
+      "target": "abc",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\base.py",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_base_py",
+      "target": "scrapers_base_search",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\base.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_registry_py",
+      "target": "app_scrapers_adapters_generic_bs4",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\registry.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_registry_py",
+      "target": "app_scrapers_adapters_generic_playwright",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\registry.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_registry_py",
+      "target": "app_scrapers_adapters_greenhouse",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\registry.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_registry_py",
+      "target": "app_scrapers_adapters_lever",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\registry.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_registry_py",
+      "target": "app_scrapers_adapters_linkedin_public",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\registry.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_registry_py",
+      "target": "app_scrapers_adapters_workday",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\registry.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_registry_py",
+      "target": "app_scrapers_base",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\registry.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_registry_py",
+      "target": "scrapers_registry_build_scraper_registry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\registry.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_generic_bs4_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\generic_bs4.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_generic_bs4_py",
+      "target": "app_models_runs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\generic_bs4.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_generic_bs4_py",
+      "target": "app_scrapers_base",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\generic_bs4.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_generic_bs4_py",
+      "target": "adapters_generic_bs4_genericbs4scraper",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\generic_bs4.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "adapters_generic_bs4_genericbs4scraper",
+      "target": "basescraper",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\generic_bs4.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "adapters_generic_bs4_genericbs4scraper",
+      "target": "adapters_generic_bs4_genericbs4scraper_search",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\generic_bs4.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_generic_playwright_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\generic_playwright.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_generic_playwright_py",
+      "target": "app_models_runs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\generic_playwright.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_generic_playwright_py",
+      "target": "app_scrapers_base",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\generic_playwright.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_generic_playwright_py",
+      "target": "adapters_generic_playwright_genericplaywrightscraper",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\generic_playwright.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "adapters_generic_playwright_genericplaywrightscraper",
+      "target": "basescraper",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\generic_playwright.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "adapters_generic_playwright_genericplaywrightscraper",
+      "target": "adapters_generic_playwright_genericplaywrightscraper_search",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\generic_playwright.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_greenhouse_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\greenhouse.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_greenhouse_py",
+      "target": "app_models_runs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\greenhouse.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_greenhouse_py",
+      "target": "app_scrapers_base",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\greenhouse.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_greenhouse_py",
+      "target": "adapters_greenhouse_greenhousescraper",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\greenhouse.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "adapters_greenhouse_greenhousescraper",
+      "target": "basescraper",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\greenhouse.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "adapters_greenhouse_greenhousescraper",
+      "target": "adapters_greenhouse_greenhousescraper_search",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\greenhouse.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_lever_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\lever.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_lever_py",
+      "target": "app_models_runs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\lever.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_lever_py",
+      "target": "app_scrapers_base",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\lever.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_lever_py",
+      "target": "adapters_lever_leverscraper",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\lever.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "adapters_lever_leverscraper",
+      "target": "basescraper",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\lever.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "adapters_lever_leverscraper",
+      "target": "adapters_lever_leverscraper_search",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\lever.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_linkedin_public_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\linkedin_public.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_linkedin_public_py",
+      "target": "app_models_runs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\linkedin_public.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_linkedin_public_py",
+      "target": "app_scrapers_base",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\linkedin_public.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_linkedin_public_py",
+      "target": "app_services_search_urls",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\linkedin_public.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_linkedin_public_py",
+      "target": "adapters_linkedin_public_linkedinpublicscraper",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\linkedin_public.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "adapters_linkedin_public_linkedinpublicscraper",
+      "target": "basescraper",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\linkedin_public.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "adapters_linkedin_public_linkedinpublicscraper",
+      "target": "adapters_linkedin_public_linkedinpublicscraper_search",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\linkedin_public.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "adapters_linkedin_public_linkedinpublicscraper",
+      "target": "adapters_linkedin_public_linkedinpublicscraper_build_search_urls",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\linkedin_public.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "adapters_linkedin_public_linkedinpublicscraper_search",
+      "target": "adapters_linkedin_public_linkedinpublicscraper_build_search_urls",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\linkedin_public.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_workday_py",
+      "target": "typing",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\workday.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_workday_py",
+      "target": "app_models_runs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\workday.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_workday_py",
+      "target": "app_scrapers_base",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\workday.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_scrapers_adapters_workday_py",
+      "target": "adapters_workday_workdayscraper",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\workday.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "adapters_workday_workdayscraper",
+      "target": "basescraper",
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\workday.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "adapters_workday_workdayscraper",
+      "target": "adapters_workday_workdayscraper_search",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\workday.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "adapters_init_rationale_1",
+      "target": "app_scrapers_adapters_init_py",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\scrapers\\adapters\\__init__.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_deduper_py",
+      "target": "app_models_jobs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\deduper.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_deduper_py",
+      "target": "services_deduper_dedupe_jobs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\deduper.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_deduper_py",
+      "target": "services_deduper_rank_job",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\deduper.py",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "services_deduper_dedupe_jobs",
+      "target": "services_deduper_rank_job",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\deduper.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_exporter_py",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\exporter.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_exporter_py",
+      "target": "app_models_jobs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\exporter.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_exporter_py",
+      "target": "app_models_runs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\exporter.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_exporter_py",
+      "target": "app_services_query_builder",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\exporter.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_exporter_py",
+      "target": "services_exporter_write_workbook",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\exporter.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_exporter_py",
+      "target": "services_exporter_job_to_row",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\exporter.py",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "services_exporter_write_workbook",
+      "target": "services_exporter_job_to_row",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\exporter.py",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_normalizer_py",
+      "target": "app_models_jobs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\normalizer.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_normalizer_py",
+      "target": "app_utils_dates",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\normalizer.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_normalizer_py",
+      "target": "app_utils_hashing",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\normalizer.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_normalizer_py",
+      "target": "app_utils_salary",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\normalizer.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_normalizer_py",
+      "target": "app_utils_text",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\normalizer.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_normalizer_py",
+      "target": "services_normalizer_normalize_job",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\normalizer.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_orchestrator_py",
+      "target": "logging",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_orchestrator_py",
+      "target": "uuid",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_orchestrator_py",
+      "target": "app_config",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_orchestrator_py",
+      "target": "app_db_repositories",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_orchestrator_py",
+      "target": "app_models_jobs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_orchestrator_py",
+      "target": "app_models_runs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_orchestrator_py",
+      "target": "app_scrapers_registry",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_orchestrator_py",
+      "target": "app_services_deduper",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_orchestrator_py",
+      "target": "app_services_exporter",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_orchestrator_py",
+      "target": "app_services_query_builder",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_orchestrator_py",
+      "target": "app_services_scorer",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_orchestrator_py",
+      "target": "app_utils_dates",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_orchestrator_py",
+      "target": "services_orchestrator_runorchestrator",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "services_orchestrator_runorchestrator",
+      "target": "services_orchestrator_runorchestrator_init",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "services_orchestrator_runorchestrator",
+      "target": "services_orchestrator_runorchestrator_create_run",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "services_orchestrator_runorchestrator",
+      "target": "services_orchestrator_runorchestrator_get_run",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "services_orchestrator_runorchestrator",
+      "target": "services_orchestrator_runorchestrator_execute_run",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "services_orchestrator_runorchestrator",
+      "target": "services_orchestrator_runorchestrator_select_scrapers",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "services_orchestrator_runorchestrator",
+      "target": "services_orchestrator_runorchestrator_score_and_sort",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "services_orchestrator_runorchestrator_execute_run",
+      "target": "services_orchestrator_runorchestrator_select_scrapers",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "services_orchestrator_runorchestrator_execute_run",
+      "target": "services_orchestrator_runorchestrator_score_and_sort",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_query_builder_py",
+      "target": "services_query_builder_build_queries",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\query_builder.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_query_builder_py",
+      "target": "services_query_builder_expand_role",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\query_builder.py",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_query_builder_py",
+      "target": "services_query_builder_unique_preserving_order",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\query_builder.py",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "services_query_builder_build_queries",
+      "target": "services_query_builder_expand_role",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\query_builder.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "services_query_builder_build_queries",
+      "target": "services_query_builder_unique_preserving_order",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\query_builder.py",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_scorer_py",
+      "target": "datetime",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\scorer.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_scorer_py",
+      "target": "app_models_jobs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\scorer.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_scorer_py",
+      "target": "app_models_runs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\scorer.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_scorer_py",
+      "target": "services_scorer_score_job",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\scorer.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_scorer_py",
+      "target": "services_scorer_is_recent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\scorer.py",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_scorer_py",
+      "target": "services_scorer_is_within_seconds",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\scorer.py",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_scorer_py",
+      "target": "services_scorer_parse_datetime",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\scorer.py",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "services_scorer_score_job",
+      "target": "services_scorer_is_recent",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\scorer.py",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "services_scorer_score_job",
+      "target": "services_scorer_is_within_seconds",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\scorer.py",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "services_scorer_is_recent",
+      "target": "services_scorer_parse_datetime",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\scorer.py",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "services_scorer_is_within_seconds",
+      "target": "services_scorer_parse_datetime",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\scorer.py",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_search_urls_py",
+      "target": "urllib_parse",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\search_urls.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_search_urls_py",
+      "target": "services_search_urls_build_linkedin_search_url",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\search_urls.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_search_urls_py",
+      "target": "services_search_urls_build_linkedin_guest_listing_url",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\services\\search_urls.py",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "app_utils_dates_py",
+      "target": "datetime",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\utils\\dates.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_utils_dates_py",
+      "target": "utils_dates_utc_now_iso",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\utils\\dates.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_utils_hashing_py",
+      "target": "hashlib",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\utils\\hashing.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_utils_hashing_py",
+      "target": "utils_hashing_stable_job_hash",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\utils\\hashing.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_utils_salary_py",
+      "target": "re",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\utils\\salary.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_utils_salary_py",
+      "target": "utils_salary_parse_salary_text",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\utils\\salary.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_utils_text_py",
+      "target": "re",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\utils\\text.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_utils_text_py",
+      "target": "utils_text_normalize_whitespace",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\utils\\text.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_utils_urls_py",
+      "target": "urllib_parse",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\utils\\urls.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_utils_urls_py",
+      "target": "utils_urls_canonicalize_url",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\utils\\urls.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_deduper_py",
+      "target": "app_models_jobs",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_deduper.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_deduper_py",
+      "target": "app_services_deduper",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_deduper.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_deduper_py",
+      "target": "tests_test_deduper_test_deduper_prefers_higher_priority_source",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_deduper.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_query_builder_py",
+      "target": "app_services_query_builder",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_query_builder.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_query_builder_py",
+      "target": "tests_test_query_builder_test_query_builder_expands_role_aliases_and_locations",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_query_builder.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_search_urls_py",
+      "target": "app_services_search_urls",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_search_urls.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_search_urls_py",
+      "target": "tests_test_search_urls_test_linkedin_search_url_uses_time_window_and_recent_sort",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_search_urls.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_search_urls_py",
+      "target": "tests_test_search_urls_test_linkedin_guest_listing_url_supports_two_hour_boost_window",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests\\test_search_urls.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "db_repositories_runrepository",
+      "target": "models_jobs_canonicaljob",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L7",
+      "weight": 0.8
+    },
+    {
+      "source": "db_repositories_runrepository",
+      "target": "models_runs_runcreaterequest",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L8",
+      "weight": 0.8
+    },
+    {
+      "source": "db_repositories_runrepository",
+      "target": "models_runs_runrecord",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L8",
+      "weight": 0.8
+    },
+    {
+      "source": "scrapers_base_scrapeerror",
+      "target": "models_jobs_canonicaljob",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\base.py",
+      "source_location": "L7",
+      "weight": 0.8
+    },
+    {
+      "source": "scrapers_base_scraperesult",
+      "target": "models_jobs_canonicaljob",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\base.py",
+      "source_location": "L7",
+      "weight": 0.8
+    },
+    {
+      "source": "scrapers_base_basescraper",
+      "target": "models_jobs_canonicaljob",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\base.py",
+      "source_location": "L7",
+      "weight": 0.8
+    },
+    {
+      "source": "scrapers_base_scrapeerror",
+      "target": "models_runs_runcreaterequest",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\base.py",
+      "source_location": "L8",
+      "weight": 0.8
+    },
+    {
+      "source": "scrapers_base_scraperesult",
+      "target": "models_runs_runcreaterequest",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\base.py",
+      "source_location": "L8",
+      "weight": 0.8
+    },
+    {
+      "source": "scrapers_base_basescraper",
+      "target": "models_runs_runcreaterequest",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\base.py",
+      "source_location": "L8",
+      "weight": 0.8
+    },
+    {
+      "source": "adapters_generic_bs4_genericbs4scraper",
+      "target": "models_runs_runcreaterequest",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\adapters\\generic_bs4.py",
+      "source_location": "L5",
+      "weight": 0.8
+    },
+    {
+      "source": "adapters_generic_bs4_genericbs4scraper",
+      "target": "scrapers_base_basescraper",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\adapters\\generic_bs4.py",
+      "source_location": "L6",
+      "weight": 0.8
+    },
+    {
+      "source": "adapters_generic_bs4_genericbs4scraper",
+      "target": "scrapers_base_scraperesult",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\adapters\\generic_bs4.py",
+      "source_location": "L6",
+      "weight": 0.8
+    },
+    {
+      "source": "adapters_generic_playwright_genericplaywrightscraper",
+      "target": "models_runs_runcreaterequest",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\adapters\\generic_playwright.py",
+      "source_location": "L5",
+      "weight": 0.8
+    },
+    {
+      "source": "adapters_generic_playwright_genericplaywrightscraper",
+      "target": "scrapers_base_basescraper",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\adapters\\generic_playwright.py",
+      "source_location": "L6",
+      "weight": 0.8
+    },
+    {
+      "source": "adapters_generic_playwright_genericplaywrightscraper",
+      "target": "scrapers_base_scraperesult",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\adapters\\generic_playwright.py",
+      "source_location": "L6",
+      "weight": 0.8
+    },
+    {
+      "source": "adapters_greenhouse_greenhousescraper",
+      "target": "models_runs_runcreaterequest",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\adapters\\greenhouse.py",
+      "source_location": "L5",
+      "weight": 0.8
+    },
+    {
+      "source": "adapters_greenhouse_greenhousescraper",
+      "target": "scrapers_base_basescraper",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\adapters\\greenhouse.py",
+      "source_location": "L6",
+      "weight": 0.8
+    },
+    {
+      "source": "adapters_greenhouse_greenhousescraper",
+      "target": "scrapers_base_scraperesult",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\adapters\\greenhouse.py",
+      "source_location": "L6",
+      "weight": 0.8
+    },
+    {
+      "source": "adapters_lever_leverscraper",
+      "target": "models_runs_runcreaterequest",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\adapters\\lever.py",
+      "source_location": "L5",
+      "weight": 0.8
+    },
+    {
+      "source": "adapters_lever_leverscraper",
+      "target": "scrapers_base_basescraper",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\adapters\\lever.py",
+      "source_location": "L6",
+      "weight": 0.8
+    },
+    {
+      "source": "adapters_lever_leverscraper",
+      "target": "scrapers_base_scraperesult",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\adapters\\lever.py",
+      "source_location": "L6",
+      "weight": 0.8
+    },
+    {
+      "source": "adapters_linkedin_public_linkedinpublicscraper",
+      "target": "models_runs_runcreaterequest",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\adapters\\linkedin_public.py",
+      "source_location": "L5",
+      "weight": 0.8
+    },
+    {
+      "source": "adapters_linkedin_public_linkedinpublicscraper",
+      "target": "scrapers_base_basescraper",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\adapters\\linkedin_public.py",
+      "source_location": "L6",
+      "weight": 0.8
+    },
+    {
+      "source": "adapters_linkedin_public_linkedinpublicscraper",
+      "target": "scrapers_base_scraperesult",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\adapters\\linkedin_public.py",
+      "source_location": "L6",
+      "weight": 0.8
+    },
+    {
+      "source": "adapters_workday_workdayscraper",
+      "target": "models_runs_runcreaterequest",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\adapters\\workday.py",
+      "source_location": "L5",
+      "weight": 0.8
+    },
+    {
+      "source": "adapters_workday_workdayscraper",
+      "target": "scrapers_base_basescraper",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\adapters\\workday.py",
+      "source_location": "L6",
+      "weight": 0.8
+    },
+    {
+      "source": "adapters_workday_workdayscraper",
+      "target": "scrapers_base_scraperesult",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\scrapers\\adapters\\workday.py",
+      "source_location": "L6",
+      "weight": 0.8
+    },
+    {
+      "source": "services_orchestrator_runorchestrator",
+      "target": "app_config_settings",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L6",
+      "weight": 0.8
+    },
+    {
+      "source": "services_orchestrator_runorchestrator",
+      "target": "db_repositories_runrepository",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L7",
+      "weight": 0.8
+    },
+    {
+      "source": "services_orchestrator_runorchestrator",
+      "target": "models_jobs_canonicaljob",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L8",
+      "weight": 0.8
+    },
+    {
+      "source": "services_orchestrator_runorchestrator",
+      "target": "models_runs_runcreaterequest",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L9",
+      "weight": 0.8
+    },
+    {
+      "source": "services_orchestrator_runorchestrator",
+      "target": "models_runs_runrecord",
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L9",
+      "weight": 0.8
+    },
+    {
+      "source": "app_deps_get_run_repository",
+      "target": "app_config_get_settings",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\deps.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "app_deps_get_run_repository",
+      "target": "db_repositories_runrepository",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\deps.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "app_deps_get_orchestrator",
+      "target": "app_config_get_settings",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\deps.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "app_deps_get_orchestrator",
+      "target": "services_orchestrator_runorchestrator",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\deps.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "app_main_lifespan",
+      "target": "app_config_get_settings",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\main.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "app_main_lifespan",
+      "target": "core_logging_setup_logging",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\main.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "app_main_lifespan",
+      "target": "db_sqlite_init_db",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\main.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "routes_runs_create_run",
+      "target": "app_deps_get_orchestrator",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\api\\routes\\runs.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "routes_runs_get_run",
+      "target": "app_deps_get_orchestrator",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\api\\routes\\runs.py",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "routes_runs_download_run",
+      "target": "app_deps_get_orchestrator",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\api\\routes\\runs.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "db_repositories_runrepository_create_run",
+      "target": "db_sqlite_connect",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "db_repositories_runrepository_update_run",
+      "target": "db_sqlite_connect",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "db_repositories_runrepository_get_run",
+      "target": "db_sqlite_connect",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "db_repositories_runrepository_get_run",
+      "target": "models_runs_runrecord",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "db_repositories_runrepository_record_jobs",
+      "target": "db_sqlite_connect",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "db_repositories_runrepository_record_error",
+      "target": "db_sqlite_connect",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "db_repositories_runrepository_record_error",
+      "target": "utils_dates_utc_now_iso",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\db\\repositories.py",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "scrapers_registry_build_scraper_registry",
+      "target": "adapters_linkedin_public_linkedinpublicscraper",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\scrapers\\registry.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "scrapers_registry_build_scraper_registry",
+      "target": "adapters_greenhouse_greenhousescraper",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\scrapers\\registry.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "scrapers_registry_build_scraper_registry",
+      "target": "adapters_lever_leverscraper",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\scrapers\\registry.py",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "scrapers_registry_build_scraper_registry",
+      "target": "adapters_workday_workdayscraper",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\scrapers\\registry.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "scrapers_registry_build_scraper_registry",
+      "target": "adapters_generic_bs4_genericbs4scraper",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\scrapers\\registry.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "scrapers_registry_build_scraper_registry",
+      "target": "adapters_generic_playwright_genericplaywrightscraper",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\scrapers\\registry.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "adapters_generic_bs4_genericbs4scraper_search",
+      "target": "scrapers_base_scraperesult",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\scrapers\\adapters\\generic_bs4.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "adapters_generic_playwright_genericplaywrightscraper_search",
+      "target": "scrapers_base_scraperesult",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\scrapers\\adapters\\generic_playwright.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "adapters_greenhouse_greenhousescraper_search",
+      "target": "scrapers_base_scraperesult",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\scrapers\\adapters\\greenhouse.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "adapters_lever_leverscraper_search",
+      "target": "scrapers_base_scraperesult",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\scrapers\\adapters\\lever.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "adapters_linkedin_public_linkedinpublicscraper_search",
+      "target": "scrapers_base_scraperesult",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\scrapers\\adapters\\linkedin_public.py",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "adapters_linkedin_public_linkedinpublicscraper_build_search_urls",
+      "target": "services_search_urls_build_linkedin_guest_listing_url",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\scrapers\\adapters\\linkedin_public.py",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "adapters_workday_workdayscraper_search",
+      "target": "scrapers_base_scraperesult",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\scrapers\\adapters\\workday.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "services_exporter_write_workbook",
+      "target": "services_query_builder_build_queries",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\services\\exporter.py",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "services_normalizer_normalize_job",
+      "target": "utils_text_normalize_whitespace",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\services\\normalizer.py",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "services_normalizer_normalize_job",
+      "target": "utils_salary_parse_salary_text",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\services\\normalizer.py",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "services_normalizer_normalize_job",
+      "target": "models_jobs_canonicaljob",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\services\\normalizer.py",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "services_normalizer_normalize_job",
+      "target": "utils_dates_utc_now_iso",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\services\\normalizer.py",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "services_normalizer_normalize_job",
+      "target": "utils_hashing_stable_job_hash",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\services\\normalizer.py",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "services_orchestrator_runorchestrator_create_run",
+      "target": "models_runs_runrecord",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "services_orchestrator_runorchestrator_create_run",
+      "target": "utils_dates_utc_now_iso",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "services_orchestrator_runorchestrator_execute_run",
+      "target": "services_query_builder_build_queries",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "services_orchestrator_runorchestrator_execute_run",
+      "target": "scrapers_registry_build_scraper_registry",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "services_orchestrator_runorchestrator_execute_run",
+      "target": "services_deduper_dedupe_jobs",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "services_orchestrator_runorchestrator_execute_run",
+      "target": "services_exporter_write_workbook",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "services_orchestrator_runorchestrator_execute_run",
+      "target": "utils_dates_utc_now_iso",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "services_orchestrator_runorchestrator_score_and_sort",
+      "target": "services_scorer_score_job",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app\\services\\orchestrator.py",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_deduper_test_deduper_prefers_higher_priority_source",
+      "target": "models_jobs_canonicaljob",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests\\test_deduper.py",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_deduper_test_deduper_prefers_higher_priority_source",
+      "target": "services_deduper_dedupe_jobs",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests\\test_deduper.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_query_builder_test_query_builder_expands_role_aliases_and_locations",
+      "target": "services_query_builder_build_queries",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests\\test_query_builder.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_search_urls_test_linkedin_search_url_uses_time_window_and_recent_sort",
+      "target": "services_search_urls_build_linkedin_search_url",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests\\test_search_urls.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_test_search_urls_test_linkedin_guest_listing_url_supports_two_hour_boost_window",
+      "target": "services_search_urls_build_linkedin_guest_listing_url",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests\\test_search_urls.py",
+      "source_location": "L17",
+      "weight": 1.0
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

@@ -1,0 +1,24 @@
+linkedin_public:
+  enabled: true
+  mode: requests
+  priority: 1
+greenhouse:
+  enabled: false
+  mode: requests
+  priority: 3
+lever:
+  enabled: false
+  mode: requests
+  priority: 3
+workday:
+  enabled: false
+  mode: requests
+  priority: 3
+generic_bs4:
+  enabled: false
+  mode: requests
+  priority: 5
+generic_playwright:
+  enabled: false
+  mode: playwright
+  priority: 6

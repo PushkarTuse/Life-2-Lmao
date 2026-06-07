@@ -1,0 +1,16 @@
+.git
+.pytest_cache
+.codex
+.cursor
+.obsidian
+__pycache__
+ca_job_discovery_tool.egg-info
+data/exports
+data/logs
+data/runs
+data/snapshots
+graphify-out
+obsidian-out
+onyx-out
+docs
+blockers

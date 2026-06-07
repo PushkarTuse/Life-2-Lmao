@@ -1,0 +1,65 @@
+.venv/
+venv/
+env/
+node_modules/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+*.pyo
+*.pyd
+
+# Local secrets and deployment state
+.env
+.env.*
+!.env.example
+.vercel/
+frontend/.vercel/
+.railway/
+
+# Runtime databases, logs, exports, and browser profiles
+*.sqlite
+*.sqlite3
+*.db
+*.log
+*.pid
+*.xlsx
+*.xlsm
+*.xls
+/logs/
+data/chrome-cdp-profile/
+data/exports/*
+data/logs/*
+data/runs/*
+data/snapshots/*
+data/public-validation/
+data/test-*/
+data/pytest-temp*/
+data/tmp*/
+data/smoke-*/
+data/local-server-check/
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+!data/exports/.gitkeep
+!data/logs/.gitkeep
+!data/runs/.gitkeep
+!data/snapshots/.gitkeep
+
+# Large accidental audit artifacts kept locally only
+accidental_scan_report.txt
+accidental_dat_spect_cleanup_report.md
+accidental_dat_spect_backup/
+pytest-temp-run*/
+blockers/
+
+# Keep human-readable AI graph artifacts, but not generated caches/extracted workbooks
+graphify-out/cache/
+graphify-out/converted/
+
+# Nested Git metadata from local tool/vendor folders
+**/.git/
+obsidian/graphify/
+ca_job_discovery_tool.egg-info/
+data/chrome-dom.html

@@ -1,0 +1,233 @@
+company,domain,priority
+Deloitte,Finance,1
+EY,Finance,1
+Ernst & Young,Finance,1
+KPMG,Finance,1
+PwC,Finance,1
+PricewaterhouseCoopers,Finance,1
+Grant Thornton,Finance,2
+BDO,Finance,2
+RSM,Finance,2
+Mazars,Finance,2
+Nangia Andersen,Finance,2
+Walker Chandiok,Finance,2
+MSKA & Associates,Finance,2
+SR Batliboi,Finance,2
+Haribhakti & Co,Finance,2
+Lodha & Co,Finance,2
+Suresh Surana,Finance,2
+Singhi & Co,Finance,2
+ASA & Associates,Finance,2
+CNK & Associates,Finance,2
+McKinsey,Finance,1
+Boston Consulting Group,Finance,1
+BCG,Finance,1
+Bain,Finance,1
+Accenture,Finance,2
+Accenture Strategy,Finance,2
+Deloitte Consulting,Finance,2
+EY Consulting,Finance,2
+KPMG Advisory,Finance,2
+PwC Advisory,Finance,2
+Alvarez & Marsal,Finance,2
+A&M India,Finance,2
+FTI Consulting,Finance,2
+Kroll,Finance,2
+Duff & Phelps,Finance,2
+Goldman Sachs,Finance,1
+JP Morgan,Finance,1
+JPMorgan Chase,Finance,1
+Morgan Stanley,Finance,1
+Citi,Finance,1
+Citigroup,Finance,1
+HSBC,Finance,1
+Barclays,Finance,1
+Deutsche Bank,Finance,1
+UBS,Finance,1
+Nomura,Finance,1
+Standard Chartered,Finance,1
+Bank of America,Finance,1
+BofA,Finance,1
+BNP Paribas,Finance,1
+Societe Generale,Finance,1
+HDFC Bank,Finance,2
+ICICI Bank,Finance,2
+Axis Bank,Finance,2
+Kotak Mahindra Bank,Finance,2
+IndusInd Bank,Finance,2
+Yes Bank,Finance,2
+IDFC First Bank,Finance,2
+SBI,Finance,2
+State Bank of India,Finance,2
+PNB,Finance,3
+Punjab National Bank,Finance,3
+Bank of Baroda,Finance,3
+Bajaj Finance,Finance,2
+Tata Capital,Finance,2
+Aditya Birla Capital,Finance,2
+Muthoot Finance,Finance,3
+Shriram Finance,Finance,3
+IIFL Finance,Finance,3
+L&T Finance,Finance,3
+Razorpay,Finance,2
+Paytm,Finance,2
+PhonePe,Finance,2
+Pine Labs,Finance,2
+CRED,Finance,2
+Zerodha,Finance,2
+Groww,Finance,2
+Upstox,Finance,2
+PolicyBazaar,Finance,3
+Navi,Finance,3
+BharatPe,Finance,3
+Lendingkart,Finance,3
+MobiKwik,Finance,3
+Cashfree,Finance,3
+PayU,Finance,3
+Reliance Industries,Finance,2
+Tata Group,Finance,2
+Tata Motors,Finance,3
+Tata Steel,Finance,3
+Aditya Birla Group,Finance,2
+Mahindra Group,Finance,3
+L&T,Finance,3
+Larsen & Toubro,Finance,3
+ITC,Finance,3
+Hindustan Unilever,Finance,3
+HUL,Finance,3
+P&G,Finance,3
+Procter & Gamble,Finance,3
+Nestle,Finance,3
+Marico,Finance,3
+Asian Paints,Finance,3
+Godrej,Finance,3
+Infosys,Finance,3
+TCS,Finance,3
+Tata Consultancy Services,Finance,3
+Wipro,Finance,3
+HCLTech,Finance,3
+HCL,Finance,3
+GE,Finance,3
+Siemens,Finance,3
+Shell,Finance,3
+Amazon,Finance,3
+Google,Finance,3
+Microsoft,Finance,3
+Maersk,Finance,3
+Unilever,Finance,3
+Johnson & Johnson,Finance,3
+JLL,Finance,3
+Genpact,Finance,2
+WNS,Finance,3
+EXL,Finance,3
+Capgemini,Finance,3
+Cognizant,Finance,3
+Google,Software Engineering,1
+Microsoft,Software Engineering,1
+Amazon,Software Engineering,1
+Meta,Software Engineering,1
+Apple,Software Engineering,1
+Netflix,Software Engineering,1
+NVIDIA,Software Engineering,1
+OpenAI,Software Engineering,1
+Anthropic,Software Engineering,1
+Databricks,Software Engineering,1
+Stripe,Software Engineering,1
+Atlassian,Software Engineering,1
+Adobe,Software Engineering,1
+Salesforce,Software Engineering,1
+ServiceNow,Software Engineering,2
+Workday,Software Engineering,2
+Uber,Software Engineering,2
+Airbnb,Software Engineering,2
+Shopify,Software Engineering,2
+Flipkart,Software Engineering,2
+Razorpay,Software Engineering,2
+Groww,Software Engineering,2
+Zerodha,Software Engineering,2
+PhonePe,Software Engineering,2
+Swiggy,Software Engineering,2
+Zomato,Software Engineering,2
+Zepto,Software Engineering,2
+Meesho,Software Engineering,2
+Freshworks,Software Engineering,2
+Zoho,Software Engineering,2
+Postman,Software Engineering,2
+BrowserStack,Software Engineering,2
+CRED,Software Engineering,2
+Pine Labs,Software Engineering,2
+Paytm,Software Engineering,2
+Jio Platforms,Software Engineering,3
+Tata Digital,Software Engineering,3
+Deutsche Bank,Software Engineering,3
+Wells Fargo,Software Engineering,3
+Mastercard,Software Engineering,3
+Visa,Software Engineering,3
+Adyen,Software Engineering,3
+Pentagram,Graphic Design,1
+Landor,Graphic Design,1
+Interbrand,Graphic Design,1
+Wolff Olins,Graphic Design,1
+DesignStudio,Graphic Design,1
+IDEO,Graphic Design,1
+Frog,Graphic Design,1
+MetaDesign,Graphic Design,2
+Fantasy,Graphic Design,2
+Superside,Graphic Design,2
+Elephant Design,Graphic Design,2
+Lopez Design,Graphic Design,2
+Idiom Design,Graphic Design,2
+Ray+Keshavan,Graphic Design,2
+Schbang,Graphic Design,2
+The Minimalist,Graphic Design,2
+Ogilvy,Graphic Design,2
+Dentsu Creative,Graphic Design,2
+VML,Graphic Design,2
+Leo Burnett,Graphic Design,2
+McCann,Graphic Design,2
+L&K Saatchi & Saatchi,Graphic Design,2
+Canva,Graphic Design,2
+Figma,Graphic Design,1
+Google,Graphic Design,2
+Microsoft,Graphic Design,2
+Atlassian,Graphic Design,2
+Razorpay,Graphic Design,3
+PhonePe,Graphic Design,3
+Flipkart,Graphic Design,3
+WPP,Ad Planning,1
+GroupM,Ad Planning,1
+Mindshare,Ad Planning,1
+Wavemaker,Ad Planning,1
+EssenceMediacom,Ad Planning,1
+Omnicom,Ad Planning,1
+OMD,Ad Planning,1
+PHD,Ad Planning,1
+IPG Mediabrands,Ad Planning,1
+Publicis Groupe,Ad Planning,1
+Starcom,Ad Planning,1
+Zenith,Ad Planning,1
+Dentsu,Ad Planning,1
+Carat,Ad Planning,1
+iProspect,Ad Planning,1
+Merkle,Ad Planning,2
+Ogilvy,Ad Planning,2
+VML,Ad Planning,2
+Grey,Ad Planning,2
+BBDO,Ad Planning,2
+TBWA,Ad Planning,2
+McCann,Ad Planning,2
+Leo Burnett,Ad Planning,2
+Saatchi & Saatchi,Ad Planning,2
+Dentsu Creative,Ad Planning,2
+Droga5,Ad Planning,2
+Accenture Song,Ad Planning,2
+Deloitte Digital,Ad Planning,2
+Madison World,Ad Planning,2
+MullenLowe Lintas,Ad Planning,2
+Rediffusion,Ad Planning,3
+Schbang,Ad Planning,3
+Social Beat,Ad Planning,3
+Kinnect,Ad Planning,3
+Webchutney,Ad Planning,3
+Interactive Avenues,Ad Planning,3
+Performics,Ad Planning,3
